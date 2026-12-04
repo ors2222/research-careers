@@ -2,6 +2,13 @@
 
 Each entry records a change that exists in the repository. Release 1.0 is still in progress until the site is published and its live URL is verified.
 
+## December 4, 2026 — Review 3 Build A/B
+
+- Published Build A as the editorial Career Fieldnotes layout and added Build B as a separate project-first layout.
+- Added a direct Build A/B project-record page with setup instructions, a transparent AI-assistance note, and the Canvas privacy boundary.
+- Added the same uncoached classmate tasks for both layouts, with the human test clearly marked pending.
+- Kept the T-shirt storefront demo labeled as planned/local-only; linked the current repository and open PR rather than implying a public demo exists.
+
 ## December 4, 2026 — React project-path filter and peer feedback
 
 - Added a React filter for the proposed Product, Business, and Technology paths; other site pages remain static.

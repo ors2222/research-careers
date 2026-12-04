@@ -7,6 +7,9 @@ A source-backed career exploration and portfolio site about Product Management a
 ## Start here
 
 - [Open the published career research website](https://ors2222.github.io/research-careers/)
+- [Review 3 Build A/B comparison, setup, and peer-test record](https://ors2222.github.io/research-careers/build.html)
+- [Build A: editorial fieldnotes](https://ors2222.github.io/research-careers/)
+- [Build B: project-first portfolio](https://ors2222.github.io/research-careers/projects.html)
 - [View the homepage HTML source](index.html)
 - [Styled project plan and issue map](https://ors2222.github.io/research-careers/plan.html)
 - [Project plan Markdown source](PROJECT_PLAN.md)
@@ -23,6 +26,8 @@ A source-backed career exploration and portfolio site about Product Management a
 - [LinkedIn profile](https://www.linkedin.com/in/omari-sellers-94310a454/)
 
 The site uses employer career pages for job responsibilities and qualifications. BLS figures are adjacent occupational context and are not presented as Product Manager-specific projections. The T-shirt brand project is separate; its assumptions and pending work remain labeled.
+
+The Build A/B page is the direct Review 3 project-record link. It includes a repeatable classmate test; human test results remain pending until a classmate completes it. Both layouts are built and published from this repository's `main` branch through GitHub Pages.
 
 ## Run locally
 

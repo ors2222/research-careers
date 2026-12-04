@@ -35,6 +35,8 @@ await mkdir(research, { recursive: true });
 
 for (const file of [
   "index.html",
+  "projects.html",
+  "build.html",
   "styles.css",
   "resume.html",
   "revisions.html",

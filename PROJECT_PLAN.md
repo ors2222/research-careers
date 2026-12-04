@@ -212,3 +212,17 @@ If the classmate has not yet added feedback:
 - Continue work that does not depend on another person's feedback.
 - Ask the reviewer again if a deadline approaches.
 - Contact Professor Williams if reviewer contact remains unresolved.
+
+## Review 3 — Build A/B
+
+**Build record:** [Review 3 Build A/B](https://ors2222.github.io/research-careers/build.html)
+
+**Build A:** [Editorial Career Fieldnotes](https://ors2222.github.io/research-careers/)
+
+**Build B:** [Project-first portfolio](https://ors2222.github.io/research-careers/projects.html)
+
+Both layouts link the T-shirt and Morrow Beauty Studio case studies, résumé draft, real GitHub and LinkedIn profiles, and the T-shirt, group, and portfolio repositories. The T-shirt storefront is still in progress: its public demo is planned, and the current preview is local-only. The repository and open implementation PR are linked as the current version. Completed group work is limited to Omari's documented contributions and linked merged PRs.
+
+The Build page records what the learner decided and reviewed, how AI assisted with layout comparison, HTML/CSS drafting, content organization, and test ideas, plus the repository setup commands. The full career reflection and personal eligibility details remain private to Canvas.
+
+**Peer-test status:** pending. The classmate should try the same findability tasks in both layouts without coaching. Record the date, device, outcomes for each task, dead ends, the classmate's preference/reason, and one suggested improvement on the public Build page. No peer findings are claimed until this test occurs. The current planned choice is Build A because it follows the approved editorial direction and gives career context before the evidence; revisit that choice after the test.

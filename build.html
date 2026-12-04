@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Review 3 Build A/B: two live portfolio layouts, setup, authorship, and a repeatable classmate test record.">
+  <meta name="theme-color" content="#fff5e7">
+  <title>Review 3 Build A/B — Career Fieldnotes</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="build-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="wordmark" href="build.html" aria-label="Build A/B home">
+      <span class="wordmark-mark" aria-hidden="true">A/B</span>
+      <span>Review 3 / Build</span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Build A</a>
+      <a href="projects.html">Build B</a>
+      <a href="resume.html">Résumé</a>
+      <a href="https://github.com/ors2222/research-careers">Repository</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="build-hero" aria-labelledby="build-title">
+      <p class="eyebrow">Review 3 / Build / two live portfolio layouts</p>
+      <h1 id="build-title">Same work.<br><em>Two ways in.</em></h1>
+      <p>Both versions include the T-shirt and group case studies, my résumé draft, public profiles, and direct links to project and portfolio code. Compare how easily you can find the same evidence in each layout.</p>
+      <div class="build-layout-cards">
+        <article class="build-layout-card build-layout-card-a">
+          <span class="build-layout-tag">Build A / editorial fieldnotes</span>
+          <h2>Start with the story.</h2>
+          <p>Career direction and role research lead into the project evidence. This follows the colorful editorial direction in my project plan.</p>
+          <a class="button button-light" href="index.html">Open Build A <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="build-layout-card build-layout-card-b">
+          <span class="build-layout-tag">Build B / project-first portfolio</span>
+          <h2>Start with the work.</h2>
+          <p>Case studies and contribution proof lead; résumé, profiles, and code are grouped for a quick scan.</p>
+          <a class="button button-dark" href="projects.html">Open Build B <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+    </section>
+
+    <section class="build-content" aria-labelledby="build-ai-title">
+      <div class="build-content-heading">
+        <p class="eyebrow">Authorship / tools / setup</p>
+        <h2 id="build-ai-title">What I built<br>and how AI helped.</h2>
+      </div>
+      <div class="build-content-grid">
+        <article class="build-note">
+          <h3>My decisions and review</h3>
+          <p>I chose the portfolio direction, selected the project evidence, clarified what is finished versus still planned, and reviewed the public claims and links. My Morrow Beauty Studio work is described as individual contributions to a team project.</p>
+        </article>
+        <article class="build-note">
+          <h3>AI assistance</h3>
+          <p>AI helped compare layout approaches, draft and refine HTML/CSS, organize content, and create test ideas. I reviewed the generated changes, checked them against the project records, and kept the final wording and layout decisions aligned with the actual evidence.</p>
+        </article>
+        <article class="build-note">
+          <h3>Source and setup</h3>
+          <p>The source lives in the <a href="https://github.com/ors2222/research-careers">portfolio repository</a>. GitHub Pages publishes the generated <code>site/</code> folder from <code>main</code>. The build is produced by <code>scripts/build-site.mjs</code>.</p>
+          <pre><code>npm ci
+npm run build
+python -m http.server 8000 --directory site</code></pre>
+          <p>Then open <code>http://localhost:8000</code>. Both layouts and this comparison page are published from the same repository.</p>
+        </article>
+      </div>
+      <p class="build-privacy-note"><strong>Privacy:</strong> the full career reflection and personal eligibility details stay in Canvas; they are not part of either public layout.</p>
+    </section>
+
+    <section class="build-content build-check-section" aria-labelledby="build-check-title">
+      <div class="build-content-heading">
+        <p class="eyebrow">Same tasks / both layouts</p>
+        <h2 id="build-check-title">A fair, uncoached<br>findability check.</h2>
+      </div>
+      <div class="build-check-copy">
+        <p>Ask a classmate to try both links without a tour or hints. Give them the same tasks in each version. Record the time, what they found, any dead ends, and what they say was clear or confusing.</p>
+        <div class="build-peer-script" aria-label="Questions to ask the classmate">
+          <h3>Ask the classmate</h3>
+          <ol>
+            <li>Without my help, can you find the T-shirt project, its repository, and the current version? What tells you whether a public demo is available?</li>
+            <li>Can you find the group project and identify my specific contribution? Which link gives you the strongest proof?</li>
+            <li>Can you find and open my résumé, LinkedIn, GitHub profile, and portfolio source repository?</li>
+            <li>Which work looks finished, and which work is still in progress or planned? What on the page helped you decide?</li>
+            <li>Which layout made those tasks easier, and what one change would improve the harder one?</li>
+          </ol>
+          <p class="build-neutral-prompt">Give both URLs and the task list, but do not point to page sections or explain where links are.</p>
+        </div>
+        <div class="build-test-table-wrap">
+          <table class="build-test-table">
+            <caption>Peer test record · results awaiting classmate</caption>
+            <thead><tr><th scope="col">Same check</th><th scope="col">Build A</th><th scope="col">Build B</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">T-shirt project, repository, current-version status</th><td>Pending</td><td>Pending</td></tr>
+              <tr><th scope="row">Group project and Omari's contribution proof</th><td>Pending</td><td>Pending</td></tr>
+              <tr><th scope="row">Résumé, LinkedIn, GitHub, portfolio code</th><td>Pending</td><td>Pending</td></tr>
+              <tr><th scope="row">Finished versus planned work understood</th><td>Pending</td><td>Pending</td></tr>
+              <tr><th scope="row">Peer's choice, reason, and improvement suggestion</th><td>Pending</td><td>Pending</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="build-result-note"><strong>Current result:</strong> the classmate comparison has not been run yet, so there are no human findings to report. After the test, add the date, device, outcomes, and the classmate's comments here before submitting this page.</p>
+      </div>
+    </section>
+
+    <section class="build-choice" aria-labelledby="build-choice-title">
+      <p class="eyebrow">Current choice / revisit after the peer check</p>
+      <h2 id="build-choice-title">I would use Build A for the main portfolio.</h2>
+      <p>Its editorial story fits the plan's colorful direction and gives readers career context before they inspect the evidence. Build B is a useful alternative for readers who want project proof immediately. I will keep the choice only if the classmate check confirms that the evidence is still easy to find in A.</p>
+      <div class="build-choice-links">
+        <a href="index.html">Build A / editorial fieldnotes</a>
+        <a href="projects.html">Build B / project-first</a>
+        <a href="https://github.com/ors2222/research-careers/issues">Review existing GitHub feedback</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="wordmark footer-mark" href="build.html"><span class="wordmark-mark" aria-hidden="true">A/B</span><span>Review 3 / Build</span></a>
+    <p>Human peer check pending · no results invented</p>
+    <a href="plan.html">Project plan</a>
+  </footer>
+</body>
+</html>
