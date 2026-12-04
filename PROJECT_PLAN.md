@@ -201,7 +201,7 @@ Each actual review should produce 3–5 useful GitHub issues per project. Every 
 12. **Explain the category decision** in the issue or documentation.
 13. **If changing code or content, link the issue number** in the commit or pull request.
 14. **Ask the reviewer to retry** and close the issue only after verified improvement or explain why it is intentionally not changing.
-15. **Submit one direct link** to the public Plan itself: [https://ors2222.github.io/research-careers/PROJECT_PLAN.md](https://ors2222.github.io/research-careers/PROJECT_PLAN.md). Paste this exact URL into the Plan field/entry in the existing project record. This points straight to the Markdown Plan, not just the portfolio homepage or repository root. Add the peer-feedback record that shaped it when available; do not imply feedback exists before it is received.
+15. **Submit one direct link** to the readable public Plan: [https://ors2222.github.io/research-careers/plan.html](https://ors2222.github.io/research-careers/plan.html). Paste this URL into the Plan field/entry in the existing project record. The original [Markdown Plan source](PROJECT_PLAN.md) remains available from the HTML page. Add the peer-feedback record that shaped it when available; do not imply feedback exists before it is received.
 
 ### Feedback while waiting
 

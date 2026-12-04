@@ -7,6 +7,7 @@ Each entry records a change that exists in the repository. Release 1.0 is still 
 - Added a React filter for the proposed Product, Business, and Technology paths; other site pages remain static.
 - Added accessible filter state, result announcements, keyboard controls, responsive touch targets, and reduced-motion behavior.
 - Added prominent Morrow Beauty Studio contribution evidence, readable research pages generated from the Markdown notes, and a résumé Print / Save as PDF action.
+- Added a styled HTML version of the project plan with a link back to the Markdown source.
 - Updated the GitHub Pages workflow to build the React bundle and rendered research pages before staging the public site.
 - Corrected the Portfolio anchor and recorded the source-check date as December 3, 2026.
 - Verified six open peer issues (#8–#13); the learner selected Fix and the issue topics/decisions are recorded in the Plan.

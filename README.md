@@ -8,7 +8,8 @@ A source-backed career exploration and portfolio site about Product Management a
 
 - [Open the published career research website](https://ors2222.github.io/research-careers/)
 - [View the homepage HTML source](index.html)
-- [Project plan and issue map](PROJECT_PLAN.md)
+- [Styled project plan and issue map](https://ors2222.github.io/research-careers/plan.html)
+- [Project plan Markdown source](PROJECT_PLAN.md)
 - [Revisions and change log](CHANGELOG.md)
 - [Product Manager role notes](research/product-manager.md)
 - [AI Solutions Engineer research](research/ai-solutions-engineer.md)
@@ -37,4 +38,4 @@ Open `http://localhost:8000`. The build creates `site/`, including styled HTML v
 
 ## Project tracking
 
-Work is split across the linked GitHub issues in [PROJECT_PLAN.md](PROJECT_PLAN.md). Each issue records acceptance criteria, and completed issues include the relevant commit and verification evidence.
+Work is split across the linked GitHub issues in the [styled project plan](https://ors2222.github.io/research-careers/plan.html) and its [Markdown source](PROJECT_PLAN.md). Each issue records acceptance criteria, and completed issues include the relevant commit and verification evidence.
