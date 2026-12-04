@@ -17,7 +17,7 @@ The T-shirt brand project is a case study and learning artifact. It is a separat
 - Distinguish role requirements from portfolio ideas. Do not claim the learner has skills or experience that the available project does not demonstrate.
 - Preserve research dates, source links, role level, and location; job listings and pay can change.
 - Clearly label original diagrams and page mockups as visual concepts, not screenshots, employer material, measured results, or market data.
-- Keep public personal details limited to the career motivation the learner provided for this site.
+- Keep the full reflection and personal eligibility details private to Canvas. Include résumé contact and education details on the public page only because the learner approved publication of the résumé.
 
 ## Release 1.0: researched, reviewable career site
 
@@ -68,9 +68,9 @@ The learner approved the following decisions for the portfolio implementation:
 - **Job-location preference:** prioritize New Jersey/New York or U.S.-remote roles; if a role requires hybrid work, the hybrid location should be in New Jersey or New York. The PM Google posting lists New York (arrangement not stated); the Databricks adjacent FDE posting lists NYC as a hub with a hybrid office expectation.
 - **Role-card level:** the assignment asks for two original employer postings, not a fixed job level. The selected postings have experience requirements, which are documented without claiming personal eligibility.
 - **AI role search:** on December 4, 2026, the learner asked for an employer posting titled AI Solutions Engineer in New York/New Jersey or remote in the U.S.; after the listings reviewed did not yield an exact-title match in those locations, the learner authorized using the Databricks NYC hybrid Associate Forward Deployed Engineer posting as a closely related example. Preserve its actual title and its 2+ years of experience, degree, technical-skill, hybrid, and travel requirements; do not imply the learner currently qualifies.
-- **Visual direction:** a balanced page that begins with a brief career direction, then moves to project, role, and research cards.
+- **Visual direction:** a colorful postmodern editorial portfolio that keeps the existing research site's clear hierarchy while adding vivid color, collage-like shapes, expressive type, and lightweight motion. Use HTML/CSS and small progressive enhancements; avoid blocking preloaders and make WebGL optional future work so content remains fast, usable on phones, keyboard-accessible, and comfortable with reduced motion.
 - **LinkedIn:** [Omari Sellers](https://www.linkedin.com/in/omari-sellers-94310a454/) may be linked publicly.
-- **Resume:** the learner approved publication of [Omari-Sellers-Resume.pdf](assets/Omari-Sellers-Resume.pdf). The PDF is publicly accessible in the website assets.
+- **Résumé:** the learner approved publication of [Omari-Sellers-Resume.pdf](assets/Omari-Sellers-Resume.pdf), and requested a same-site HTML résumé page that transcribes its content. Use the confirmed LinkedIn profile [linkedin.com/in/omari-sellers-94310a454](https://www.linkedin.com/in/omari-sellers-94310a454/).
 - **React documentary:** the learner will watch it before writing the component/state explanation.
 - **Peer feedback:** no verified feedback from `itssfariha-lab` was found in the repository's issues or pull requests. That collaborator check remains open and must not be treated as received feedback.
 
@@ -88,41 +88,54 @@ The learner approved the following decisions for the portfolio implementation:
 | --- | --- | --- |
 | Editorial fieldnotes | Strong personal voice and a memorable research narrative | Can require more reading before a visitor reaches projects |
 | Project-first portfolio | Leads with visible work and a quick recruiter scan | May make career motivation and research appear secondary |
-| **Balanced — selected** | Briefly establishes direction, then presents roles and projects in equal-weight cards | Requires clear headings and labels so that proposed work is not mistaken for completed work |
+| **Postmodern editorial — selected** | Keeps the research site's clear hierarchy but uses vivid color, layered shapes, expressive typography, and lightweight motion to make the portfolio memorable | Requires restrained decoration, reduced-motion support, readable contrast, and a fast path to evidence |
 
-The selected balanced layout supports a hiring-focused first impression: clear career direction, immediate access to projects, then source-backed role evidence.
+The selected postmodern editorial direction supports a hiring-focused first impression: the color and graphic energy attract attention, while clear headings and navigation preserve quick access to career direction, projects, and source-backed role evidence. Use a lightweight CSS/HTML hero interaction rather than a blocking preloader; consider WebGL only as a later enhancement if it remains optional, responsive, keyboard-accessible, and performant.
+
+### Tools considered
+
+| Tool approach | Strength | Tradeoff |
+| --- | --- | --- |
+| **Semantic HTML and CSS, with small vanilla JavaScript only where useful — selected** | Fast static pages, simple hosting, direct keyboard support, easy to inspect, and enough for bold layouts and lightweight motion | More involved interactive state would need to be written and maintained by hand |
+| React with a WebGL library such as Three.js | Reusable interactive components and room for immersive 3D scenes | Adds dependencies and loading/performance work; keyboard access, reduced motion, and phone support need deliberate alternatives |
+
+The current site is static, so HTML/CSS is the simplest fit. A 3D/WebGL scene is an optional future experiment, not a required deliverable. A blocking preloader is not selected: the page should show its useful content immediately, with decorative motion treated as enhancement.
 
 ### User stories and verification
+
+A **user story** is a short description of what a particular visitor wants to do and why. Use “As a [reader], I want [goal], so I can [reason].” The **check** says what you would inspect or test to confirm the story works.
 
 1. **As a recruiter**, I want to understand the target role in 30 seconds, so I can decide whether to keep reading.
    **Check:** the homepage names Product Management, the reader goal, and a brief career direction near the top.
 2. **As a recruiter**, I want to understand Omari's contribution to the group project and open its code on a phone, so I can inspect teamwork evidence.
    **Check:** the planned group-project story names only verified contributions, links the team repository and relevant issue/commit, and opens at a 375-pixel viewport.
-3. **As a recruiter**, I want to understand the T-shirt project's audience research, decision, and current status, so I can distinguish evidence from hypotheses.
-   **Check:** the story links the T-shirt repository and a source artifact, labels unvalidated audience assumptions, and opens at a 375-pixel viewport.
-4. **As a hiring manager**, I want to view the résumé and verify the real GitHub and LinkedIn profiles, so I can find public professional information.
-   **Check:** the résumé opens, the GitHub and LinkedIn links resolve to the learner's profiles, and no private eligibility or reflection details appear.
+3. **As a recruiter**, I want to understand the T-shirt branding class project's audience research, decision, and current status, so I can distinguish evidence from hypotheses.
+   **Check:** the story links the [T-shirt class project](https://github.com/ors2222/is117-brand-studio) and a source artifact, labels unvalidated audience assumptions, and opens at a 375-pixel viewport.
+4. **As a hiring manager**, I want to read the résumé on the portfolio site and verify the GitHub and LinkedIn profiles, so I can find public professional information without opening a separate tab for the résumé.
+   **Check:** the dedicated résumé page contains the approved résumé content, has a same-site link to the original PDF, and its GitHub and confirmed LinkedIn links resolve; no private reflection or eligibility details appear.
 5. **As a classmate or instructor**, I want to open the T-shirt, group, and portfolio repositories and find the public Plan, so I can review project evidence and the testing process.
    **Check:** every repository link is direct and labeled; the Plan contains dated decisions, stories, measures, privacy checks, and peer-feedback status.
 
 ### Project stories and public links
 
 - **Group project:** [Omari's archetype_design_persusion repository](https://github.com/ors2222/archetype_design_persusion). Its README names [Minh's completed team repository](https://github.com/mnguyenht/Minh_-archetype_design_persusion). Before writing the story, verify Omari's specific contribution from the relevant commit, issue, or pull request; do not imply sole authorship of team work.
-- **T-shirt project:** [IS117 Brand Studio repository](https://github.com/ors2222/is117-brand-studio), [competitive-landscape research](https://github.com/ors2222/is117-brand-studio/blob/feature/brand-001/docs/research/competitive-landscape-us.md), and [Brand Studio pull request #3](https://github.com/ors2222/is117-brand-studio/pull/3).
+- **T-shirt branding class project:** [IS117 Brand Studio project](https://github.com/ors2222/is117-brand-studio), [competitive-landscape research](https://github.com/ors2222/is117-brand-studio/blob/feature/brand-001/docs/research/competitive-landscape-us.md), and [Brand Studio pull request #3](https://github.com/ors2222/is117-brand-studio/pull/3).
 - **Portfolio:** [Research Careers repository](https://github.com/ors2222/research-careers) and [published Career Fieldnotes site](https://ors2222.github.io/research-careers/).
-- **Public profiles and résumé:** [GitHub profile](https://github.com/ors2222), [LinkedIn profile](https://www.linkedin.com/in/omari-sellers-94310a454/), and [public résumé PDF](assets/Omari-Sellers-Resume.pdf).
-- **Privacy boundary:** keep the full career reflection and personal eligibility details in Canvas; only publish the résumé and profile links already approved for this site.
+- **Public profiles and résumé:** [GitHub profile](https://github.com/ors2222), confirmed [LinkedIn profile](https://www.linkedin.com/in/omari-sellers-94310a454/), [same-site résumé page](resume.html), and [original résumé PDF](assets/Omari-Sellers-Resume.pdf).
+- **Privacy boundary:** keep the full career reflection and personal eligibility details in Canvas; the learner explicitly approved publishing the résumé's contact and education details on the résumé page.
 
 ### React component and state plan
 
-After the learner watches the React documentary, the site plan will explain one reuseable component and one state example in plain language. A likely component is a project card; it could accept a title, status, summary, evidence links, and a “proposed/completed” label. A likely state example is a filter that changes which portfolio projects are visible. No React implementation is required for this static project; this is a concept explanation tied to the existing site.
+After the learner watches the React documentary, the site plan will explain one reusable component and one state example in plain language. A likely component is a project card; it could accept a title, status, summary, evidence links, and a “proposed/completed” label. A likely state example is a filter that changes which portfolio projects are visible. No React implementation is required for this static project; this is a concept explanation tied to the existing site.
 
 ### Accessibility, privacy, testing, and measurement
 
-- **Keyboard check:** tab through navigation, project links, and source links; confirm visible focus and no keyboard trap.
-- **Phone check:** inspect at approximately 375 pixels wide and 768 pixels wide; verify wrapping, tap targets, and horizontal overflow.
-- **Privacy check:** do not publish the 250–350-word reflection, graduation date, work authorization, or private eligibility details. Public notes should include only the approved professional motivation and links.
+- **Keyboard check:** tab through navigation, section links, résumé contact links, and source links; confirm visible focus and no keyboard trap. The skip link must be first and usable.
+- **Phone check:** inspect the homepage, Plan, and résumé at approximately 375 pixels wide and 768 pixels wide; verify wrapping, tap targets, and horizontal overflow.
+- **Privacy check:** do not publish the 250–350-word reflection, work authorization, or private eligibility details. The learner explicitly approved the résumé content, including contact details and expected graduation year, for the public résumé page.
 - **Measure:** project-link success rate. Tool: manual test in a phone-sized browser, with pass/fail notes for every repository and source link.
+
+**Browser check recorded December 3, 2026:** the homepage, résumé, and revisions pages were opened at 320-, 375-, and 768-pixel viewport widths. Each stayed within the viewport with no horizontal overflow; primary navigation links are at least 44 pixels high. On the résumé page, the first keyboard stop is “Skip to content,” followed by the site wordmark; keyboard focus is visible, and the same-site résumé links do not request a new tab. This is a browser viewport check, not a substitute for testing on a physical phone.
 
 ### AI and peer-review process
 
@@ -157,7 +170,7 @@ Each actual review should produce 3–5 useful GitHub issues per project. Every 
 
 1. **Watch the React documentary** and take brief, original notes on components and state.
 2. **Write the target-role sentence:** name Product Management, the recruiter/hiring-manager reader, and the evidence goal.
-3. **Compare the layout options** in the public plan and retain the selected balanced layout.
+3. **Compare the layout options** in the public plan and retain the selected postmodern editorial layout, with readable content and accessible, lightweight motion.
 4. **Finalize 3–5 user stories** using the existing plan, with a practical check for each.
 5. **Plan project links:** include the T-shirt repository, the verified group repository and contribution links, portfolio repository, résumé, GitHub and LinkedIn profiles, and public Plan.
 6. **Write the React explanation:** explain one reusable component and one changing state value using the existing site.
