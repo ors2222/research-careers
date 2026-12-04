@@ -115,6 +115,7 @@ h1 em, .market-copy h2 em { color: var(--orange); font-weight: 400; }
 .contribution-links strong { font-size: .8rem; }
 .contribution-links small { margin-top: .18rem; color: var(--ink-soft); font-size: .68rem; }
 .contribution-links b { color: var(--orange-dark); }
+.contribution-content > .button { margin-bottom: .85rem; }
 .section-heading h2, .market-copy h2 { margin-bottom: 0; font-size: clamp(2.4rem, 4.5vw, 4rem); }
 .direction-section { display: grid; grid-template-columns: minmax(230px, .78fr) minmax(0, 1.22fr); gap: 4rem; border-bottom: 1px solid var(--line); }
 .direction-content { max-width: 740px; }
@@ -445,6 +446,7 @@ h1 em, .market-copy h2 em { color: var(--orange); font-weight: 400; }
 .project-first-notice { padding: .7rem .8rem; border-left: 3px solid var(--orange-dark); background: #fffaf0; color: var(--ink-soft); font-size: .73rem; }
 .project-first-links { display: flex; flex-wrap: wrap; gap: .5rem 1rem; }
 .project-first-links a { color: var(--orange-dark); font-size: .72rem; font-weight: 800; }
+.project-first-live-link { margin-bottom: .85rem; }
 .project-first-card-aside { align-self: stretch; padding: 1rem; color: var(--paper-light); background: var(--ink-deep); }
 .project-first-card-aside > span { color: var(--yellow); }
 .project-first-card-aside strong { display: block; margin: .8rem 0 .5rem; font-family: var(--display); font-size: 1.25rem; font-weight: 500; line-height: 1.15; }

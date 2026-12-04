@@ -221,7 +221,7 @@ If the classmate has not yet added feedback:
 
 **Build B:** [Project-first portfolio](https://ors2222.github.io/research-careers/projects.html)
 
-Both layouts link the T-shirt and Morrow Beauty Studio case studies, résumé draft, real GitHub and LinkedIn profiles, and the T-shirt, group, and portfolio repositories. The T-shirt storefront is still in progress: its public demo is planned, and the current preview is local-only. The repository and open implementation PR are linked as the current version. Completed group work is limited to Omari's documented contributions and linked merged PRs.
+Both layouts link the T-shirt and Morrow Beauty Studio case studies, résumé draft, real GitHub and LinkedIn profiles, and the T-shirt, group, and portfolio repositories. They also link the [live Morrow Beauty Studio team website](https://cf344.github.io/is117-group-business/) separately from the team repository and Omari's individual merged PR evidence. The T-shirt storefront is still in progress: its public demo is planned, and the current preview is local-only. The repository and open implementation PR are linked as the current version. Completed group work is limited to Omari's documented contributions and linked merged PRs.
 
 The Build page records what the learner decided and reviewed, how AI assisted with layout comparison, HTML/CSS drafting, content organization, and test ideas, plus the repository setup commands. The full career reflection and personal eligibility details remain private to Canvas.
 

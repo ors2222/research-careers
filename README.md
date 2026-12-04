@@ -19,6 +19,7 @@ A source-backed career exploration and portfolio site about Product Management a
 - [T-shirt brand project case study](research/tshirt-project.md)
 - [Dedicated résumé page](resume.html)
 - [Morrow Beauty Studio group project](https://github.com/cf344/is117-group-business)
+- [Live Morrow Beauty Studio website](https://cf344.github.io/is117-group-business/)
 - [Omari's Home Services implementation PR #2](https://github.com/cf344/is117-group-business/pull/2)
 - [Omari's salon research and form review PR #4](https://github.com/cf344/is117-group-business/pull/4)
 - [Omari's individual learning reflection PR #8](https://github.com/cf344/is117-group-business/pull/8)

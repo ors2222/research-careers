@@ -5,8 +5,9 @@ Each entry records a change that exists in the repository. Release 1.0 is still 
 ## December 4, 2026 — Review 3 Build A/B
 
 - Published Build A as the editorial Career Fieldnotes layout and added Build B as a separate project-first layout.
+- Linked the live Morrow Beauty Studio website prominently in both layouts, alongside the team repository and individual contribution PRs.
 - Added a direct Build A/B project-record page with setup instructions, a transparent AI-assistance note, and the Canvas privacy boundary.
-- Added the same uncoached classmate tasks for both layouts, with the human test clearly marked pending.
+- Updated the same uncoached classmate tasks to check the live group site, project repository, individual contribution proof, and T-shirt demo status in both layouts; the human test remains pending.
 - Kept the T-shirt storefront demo labeled as planned/local-only; linked the current repository and open PR rather than implying a public demo exists.
 
 ## December 4, 2026 — React project-path filter and peer feedback
