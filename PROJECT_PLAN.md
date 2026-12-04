@@ -175,7 +175,7 @@ Each actual review should produce 3–5 useful GitHub issues per project. Every 
 3. **Compare the layout options** in the public plan and retain the selected postmodern editorial layout, with readable content and accessible, lightweight motion.
 4. **Finalize 3–5 user stories** using the existing plan, with a practical check for each.
 5. **Plan project links:** include the T-shirt repository, the verified group repository and contribution links, portfolio repository, résumé, GitHub and LinkedIn profiles, and public Plan.
-6. **Write the React explanation:** explain one reusable component and one changing state value using the existing site.
+6. **React explanation — completed:** document the reusable-card and possible-filter examples above; keep the distinction clear that this static site does not currently use React or implement the filter.
 7. **Plan verification:** a keyboard check, a phone check, and a privacy-data check.
 8. **Plan one measurement:** project-link success rate on a phone, with a pass/fail result for each link.
 9. **Request classmate review** of one story and its test.
@@ -184,7 +184,7 @@ Each actual review should produce 3–5 useful GitHub issues per project. Every 
 12. **Explain the category decision** in the issue or documentation.
 13. **If changing code or content, link the issue number** in the commit or pull request.
 14. **Ask the reviewer to retry** and close the issue only after verified improvement or explain why it is intentionally not changing.
-15. **Submit one direct link** to the public Plan page or repository Plan file, including the peer-feedback record that shaped it.
+15. **Submit one direct link** to the public Plan itself: [https://ors2222.github.io/research-careers/PROJECT_PLAN.md](https://ors2222.github.io/research-careers/PROJECT_PLAN.md). Paste this exact URL into the Plan field/entry in the existing project record. This points straight to the Markdown Plan, not just the portfolio homepage or repository root. Add the peer-feedback record that shaped it when available; do not imply feedback exists before it is received.
 
 ### Feedback while waiting
 
