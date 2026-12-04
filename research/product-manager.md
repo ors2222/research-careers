@@ -1,8 +1,48 @@
 # Product Manager research
 
 **Direction:** exploratory Product Manager (PM).  
-**Research checked:** November 5, 2026.  
+**Research checked:** December 3, 2026.
 **Purpose:** compare actual role expectations with the learner's interests and the work that could be shown in a portfolio.
+
+## Role card: Google — Product Manager I, Ads
+
+- **Employer and title:** Google, Product Manager I, Ads.
+- **Direct source:** [Google Careers posting](https://www.google.com/about/careers/applications/jobs/results/134484035622576838-product-manager-i-ads?q=product%20manager&location=New%20York%2C%20NY).
+- **Date checked:** December 3, 2026.
+- **Role level:** Google Careers labels this posting “Mid.”
+- **Location/work arrangement:** Google lists Mountain View, California; New York, New York; and Irvine, California as location choices. The work arrangement (remote/hybrid/in-office) is not stated on the posting.
+- **Availability:** Listed in the Google Careers search results and detail page on December 3, 2026. Recheck the page before relying on availability.
+- **Application deadline:** Not stated.
+- **Student/new-graduate eligibility:** Not stated. The posting requires prior product management or related technical experience.
+- **Work authorization:** Not stated on the posting.
+
+### Responsibilities and typical work
+
+- Understand markets, competitors, and user requirements.
+- Launch products and features, test their performance, and iterate.
+- Work with engineering, marketing, legal, UX, and other teams on technology products.
+- Develop solutions by collaborating across regions, product areas, and functions.
+- Connect technical and business considerations and break complex problems into product-development steps.
+
+### Required qualifications
+
+- Bachelor's degree or equivalent practical experience.
+- 3 years of experience in product management or a related technical role.
+- 1 year of experience taking technical products from conception to launch.
+
+### Preferred qualifications
+
+- Master's degree or PhD in a technology- or business-related field.
+- 2 years in a business function such as strategic marketing, business operations, or consulting.
+- 2 years preparing and delivering technical presentations to senior leaders.
+- 2 years working cross-functionally with engineering, UX/UI, sales, finance, and other stakeholders.
+- 1 year in software development or engineering.
+- Accessibility best-practice knowledge or interest; experience or curiosity using AI productivity tools.
+
+### Personal fit and honest skill-gap note
+
+The role aligns with the learner's stated interest in connecting business needs to technology, understanding customer needs, prioritizing features, communicating ideas, and working across teams. The posting's minimum of 3 years in product management or a related technical role and 1 year taking technical products from conception to launch are experience requirements; the available portfolio research does not establish that the learner meets them. The T-shirt project currently demonstrates early competitor research, audience hypotheses, design choices, and a storefront prototype, not a validated launch or measured customer outcomes.
+
 
 ## Why this direction interests me
 
@@ -10,15 +50,15 @@ I’m exploring Product Management because I like connecting user needs to produ
 
 This is a career interest, not a final career choice or a claim of professional experience.
 
-## What the postings ask for
+## Research finding and portfolio decision
 
-| Employer and posting | Responsibilities described | Skills or evidence requested | Portfolio evidence I could build |
-| --- | --- | --- | --- |
-| [Microsoft — Product Manager: Internship Opportunities](https://apply.careers.microsoft.com/careers/job/1970393556953113) · Summer 2027 internship · Redmond, Washington · checked Nov. 5, 2026 | Understand customer experience and competitive markets; identify unmet needs; set product direction; choose roadmap priorities and tradeoffs; define features, goals, and success measures; work across teams. | Customer and market analysis, prioritization, communicating a product direction, working with engineering/design, and evaluating outcomes. The posting lists a student internship, not an experienced PM role. | Use the T-shirt site to explain an audience hypothesis, compare competitor flows, show the feature choices and tradeoffs, and propose a small test. Clearly separate work completed from what remains an idea. |
-| [Intuit — Summer 2027 Product Manager Intern](https://jobs.intuit.com/job/mountain-view/summer-2027-product-manager-intern/27595/100620927632) · checked Nov. 5, 2026 | Gather qualitative and quantitative customer information; define requirements, experiences, and use cases; create data-backed learning plans and roadmaps; lead cross-functional work; test and improve features; apply judgment when using AI. | Customer empathy, research, planning, experimentation, collaboration, AI literacy, and judgment. The listing is a 12-week student internship with multiple locations/cohorts. | Show a short interview/test plan, a prioritized improvement with a reason, a measurable question, and a before/after prototype. Document how feedback changes the next decision. |
-| [Roblox — Associate Product Manager, Early Career (2027)](https://careers.roblox.com/jobs/8143976?gh_jid=8143976&gh_src=da92d0c91) · San Mateo · checked Nov. 5, 2026 | A 21-month rotation with mentorship and hands-on work; research creator needs; analyze feedback and markets; define roadmaps; coordinate with design, data, marketing, and engineering; write specifications, experiment plans, and launch briefs. | Curiosity about user experience and behavior, communication with different audiences, collaboration, research, and turning findings into product choices. The page said applications close Nov. 20, 2026 at 5 p.m. Pacific; status can change. | Turn the brand project into a concise case study with the user's need, competitor observations, choice rationale, prototype, test plan, and the next decision. Avoid claiming measured customer outcomes until a test actually happens. |
+**Finding:** Google's posting asks the PM to understand markets, competition, and user requirements, then launch features, test performance, and iterate with cross-functional partners.
 
-These are examples of internships and early-career roles, not a complete definition of Product Management. Listings can change or close. Check each employer page before relying on application details.
+**Why it matters:** this directly connects the learner's interests in customer needs, business/technology, prioritization, and communication to real employer expectations.
+
+**Portfolio decision:** use the T-shirt project as a case study of an audience hypothesis, competitor evidence, a feature/design tradeoff, and a planned user check. Do not claim a successful launch or measured satisfaction until evidence exists.
+
+This is one current employer example, not a universal definition of Product Management. Check the linked employer page before relying on application details.
 
 ## BLS context: related, not a PM forecast
 

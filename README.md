@@ -1,6 +1,6 @@
 # Research Careers
 
-A source-backed career exploration and portfolio site about Product Management, Forward Deployed Engineering (FDE), and AI-enabled work.
+A source-backed career exploration and portfolio site about Product Management and AI Solutions Engineering.
 
 **Open the published website:** [Career Fieldnotes](https://ors2222.github.io/research-careers/)
 
@@ -11,8 +11,10 @@ A source-backed career exploration and portfolio site about Product Management, 
 - [Project plan and issue map](PROJECT_PLAN.md)
 - [Revisions and change log](CHANGELOG.md)
 - [Product Manager role notes](research/product-manager.md)
-- [FDE role notes](research/forward-deployed-engineer.md)
+- [AI Solutions Engineer research](research/ai-solutions-engineer.md)
 - [T-shirt brand project case study](research/tshirt-project.md)
+- [Public résumé PDF](assets/Omari-Sellers-Resume.pdf)
+- [LinkedIn profile](https://www.linkedin.com/in/omari-sellers-94310a454/)
 
 The site uses employer career pages for job responsibilities and qualifications. BLS figures are adjacent occupational context and are not presented as Product Manager-specific projections. The T-shirt brand project is separate; its assumptions and pending work remain labeled.
 

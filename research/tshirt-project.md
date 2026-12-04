@@ -47,7 +47,7 @@ These observations can prompt product questions: what detail does a shopper need
 3. Separate an observed behavior from an interpretation: “three people missed the size guide” is an observation if it happened; “people prefer the modernist design” is a broader claim that needs more evidence.
 4. Record one revision and why it follows from the feedback. Keep the current Brand Studio issue/PR as the source of truth for that project's decisions.
 
-The learner's current interest in Product Management fits the research, prioritization, communication, and feedback loop illustrated here. FDE comparison would need additional technical implementation and evaluation evidence; this project alone does not show production AI engineering.
+The learner's current interest in Product Management fits the research, prioritization, communication, and feedback loop illustrated here. AI Solutions Engineering would require a separate technical prototype and evaluation exercise; this project alone does not demonstrate AI engineering or production deployment.
 
 ## Sources
 

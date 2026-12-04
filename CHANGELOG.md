@@ -10,3 +10,37 @@ Each entry records a change that exists in the repository. Release 1.0 is still 
 - Still in progress: original labeled visual concepts, final issue evidence, GitHub Pages configuration, and public deployment verification.
 
 See [revisions.html](revisions.html) for the site-facing revision history and [PROJECT_PLAN.md](PROJECT_PLAN.md) for the approved scope and acceptance checks.
+
+## December 3, 2026 — Review 1 and Review 2 planning alignment
+
+- Recorded the target role, reader, portfolio goal, balanced layout choice, LinkedIn URL, resume privacy decision, React next step, and peer-feedback status.
+- Added a dated NVIDIA Technical Program Manager role card with its stated deadline and a clear availability caveat.
+- Replaced the FDE research direction with Technical Program Manager research.
+- Added public layout alternatives, user stories, React planning, accessibility/privacy checks, and a project-link measurement plan.
+- Checked repository issues and pull requests for `itssfariha-lab`; no verified peer feedback was found.
+
+## December 3, 2026 — Public résumé publication
+
+- Added the approved public résumé PDF at `assets/Omari-Sellers-Resume.pdf`.
+- Linked the PDF and the learner's LinkedIn profile from the homepage and repository README.
+
+## December 3, 2026 — Peer-feedback and Review 2 workflow
+
+- Confirmed that no GitHub issue, pull request, or comment from `itssfariha-lab` was found.
+- Added a public “Feedback status: pending” section explaining what a classmate should review and how to record useful issues.
+- Added a 15-step Review 2 checklist covering React concepts, user stories, layout, verification, private data, peer feedback, issue categories, and submission.
+
+## December 3, 2026 — Current, location-aligned role cards
+
+- Replaced the earlier Product Manager internship selection with Google's Product Manager I, Ads posting, which lists New York as a work location.
+- Replaced the earlier Google TPM posting with Amazon's Technical Program Manager, Fauna posting, based in New York.
+- Recorded each posting's exact experience/education requirements, preferred qualifications, work-arrangement status, deadline status, student eligibility, and work-authorization information.
+- Noted that the assignment does not require internships or post-graduation-only roles; neither selected Google posting claims student eligibility.
+- Aligned homepage role summaries and the project plan with the selected postings.
+
+## December 4, 2026 — AI Solutions Engineering role research
+
+- Searched employer career listings for an exact “AI Solutions Engineer” posting in New York/New Jersey or remote in the United States; the listings reviewed did not yield an exact-title posting in those locations.
+- Replaced the secondary Amazon TPM example with Databricks' NYC-hub, hybrid Associate Forward Deployed Engineer posting, an adjacent Data & AI solutions role.
+- Kept the employer's actual title distinct from the learner's AI Solutions Engineering career interest and documented the posting's 2+ years of experience, degree, technical-skill, hybrid, and travel requirements.
+- Updated the research note, homepage role card, project plan, revision history, README, and role-path visual. No AI engineering experience or current eligibility is claimed.
