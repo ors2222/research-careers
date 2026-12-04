@@ -44,3 +44,9 @@ See [revisions.html](revisions.html) for the site-facing revision history and [P
 - Replaced the secondary Amazon TPM example with Databricks' NYC-hub, hybrid Associate Forward Deployed Engineer posting, an adjacent Data & AI solutions role.
 - Kept the employer's actual title distinct from the learner's AI Solutions Engineering career interest and documented the posting's 2+ years of experience, degree, technical-skill, hybrid, and travel requirements.
 - Updated the research note, homepage role card, project plan, revision history, README, and role-path visual. No AI engineering experience or current eligibility is claimed.
+
+## December 4, 2026 — Review 2 project-story and link plan
+
+- Updated the five user stories and checks to cover both the group project and T-shirt project, résumé, real GitHub and LinkedIn profiles, and the portfolio repository.
+- Added the verified public repository links and a reminder to confirm individual group contributions from issue/commit history before describing them.
+- Added public project/profile links to the homepage and README while keeping the full reflection and personal eligibility details private to Canvas.

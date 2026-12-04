@@ -13,6 +13,9 @@ A source-backed career exploration and portfolio site about Product Management a
 - [Product Manager role notes](research/product-manager.md)
 - [AI Solutions Engineer research](research/ai-solutions-engineer.md)
 - [T-shirt brand project case study](research/tshirt-project.md)
+- [Group project repository](https://github.com/ors2222/archetype_design_persusion)
+- [Completed team repository named in the group README](https://github.com/mnguyenht/Minh_-archetype_design_persusion)
+- [GitHub profile](https://github.com/ors2222)
 - [Public résumé PDF](assets/Omari-Sellers-Resume.pdf)
 - [LinkedIn profile](https://www.linkedin.com/in/omari-sellers-94310a454/)
 

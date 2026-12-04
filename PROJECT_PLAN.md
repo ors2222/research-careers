@@ -96,14 +96,22 @@ The selected balanced layout supports a hiring-focused first impression: clear c
 
 1. **As a recruiter**, I want to understand the target role in 30 seconds, so I can decide whether to keep reading.
    **Check:** the homepage names Product Management, the reader goal, and a brief career direction near the top.
-2. **As a recruiter**, I want to open a portfolio project on a phone, so I can review evidence without a desktop.
-   **Check:** project links remain visible and readable at a 375-pixel viewport; no control requires hover.
-3. **As a reviewer**, I want to distinguish completed work from proposed work, so I do not mistake an idea for a result.
-   **Check:** every unfinished project is labeled “proposed,” “in progress,” or “hypothesis,” and no unverified result is presented.
-4. **As a hiring manager**, I want to open the T-shirt, group, and portfolio repositories, so I can inspect implementation records.
-   **Check:** public repository links are direct, named, and not replaced by screenshots.
-5. **As a classmate or instructor**, I want to find the public Plan and peer-review record, so I can verify the process behind implementation.
-   **Check:** `PROJECT_PLAN.md` is reachable from the Revisions & Plan page and contains dated decisions, stories, measures, and feedback status.
+2. **As a recruiter**, I want to understand Omari's contribution to the group project and open its code on a phone, so I can inspect teamwork evidence.
+   **Check:** the planned group-project story names only verified contributions, links the team repository and relevant issue/commit, and opens at a 375-pixel viewport.
+3. **As a recruiter**, I want to understand the T-shirt project's audience research, decision, and current status, so I can distinguish evidence from hypotheses.
+   **Check:** the story links the T-shirt repository and a source artifact, labels unvalidated audience assumptions, and opens at a 375-pixel viewport.
+4. **As a hiring manager**, I want to view the résumé and verify the real GitHub and LinkedIn profiles, so I can find public professional information.
+   **Check:** the résumé opens, the GitHub and LinkedIn links resolve to the learner's profiles, and no private eligibility or reflection details appear.
+5. **As a classmate or instructor**, I want to open the T-shirt, group, and portfolio repositories and find the public Plan, so I can review project evidence and the testing process.
+   **Check:** every repository link is direct and labeled; the Plan contains dated decisions, stories, measures, privacy checks, and peer-feedback status.
+
+### Project stories and public links
+
+- **Group project:** [Omari's archetype_design_persusion repository](https://github.com/ors2222/archetype_design_persusion). Its README names [Minh's completed team repository](https://github.com/mnguyenht/Minh_-archetype_design_persusion). Before writing the story, verify Omari's specific contribution from the relevant commit, issue, or pull request; do not imply sole authorship of team work.
+- **T-shirt project:** [IS117 Brand Studio repository](https://github.com/ors2222/is117-brand-studio), [competitive-landscape research](https://github.com/ors2222/is117-brand-studio/blob/feature/brand-001/docs/research/competitive-landscape-us.md), and [Brand Studio pull request #3](https://github.com/ors2222/is117-brand-studio/pull/3).
+- **Portfolio:** [Research Careers repository](https://github.com/ors2222/research-careers) and [published Career Fieldnotes site](https://ors2222.github.io/research-careers/).
+- **Public profiles and résumé:** [GitHub profile](https://github.com/ors2222), [LinkedIn profile](https://www.linkedin.com/in/omari-sellers-94310a454/), and [public résumé PDF](assets/Omari-Sellers-Resume.pdf).
+- **Privacy boundary:** keep the full career reflection and personal eligibility details in Canvas; only publish the résumé and profile links already approved for this site.
 
 ### React component and state plan
 
@@ -133,7 +141,7 @@ Ask one classmate to review the public career site and existing project record. 
 1. Can the reviewer explain the target role and intended reader?
 2. Can the reviewer explain one user story and describe how to test it?
 3. Does the plan distinguish completed work from proposed work?
-4. Can the reviewer open the résumé, LinkedIn, T-shirt repository, and portfolio repository links on a phone?
+4. Can the reviewer open the résumé, GitHub and LinkedIn profiles, T-shirt repository, group-project repository, and portfolio repository links on a phone?
 5. Can the reviewer find the keyboard, phone, privacy, and measurement plan?
 6. Are there any unclear labels, broken links, unsupported claims, or private-data risks?
 
@@ -151,7 +159,7 @@ Each actual review should produce 3–5 useful GitHub issues per project. Every 
 2. **Write the target-role sentence:** name Product Management, the recruiter/hiring-manager reader, and the evidence goal.
 3. **Compare the layout options** in the public plan and retain the selected balanced layout.
 4. **Finalize 3–5 user stories** using the existing plan, with a practical check for each.
-5. **Plan project links:** include the T-shirt repository, any group repository, portfolio repository, résumé, LinkedIn, and public Plan.
+5. **Plan project links:** include the T-shirt repository, the verified group repository and contribution links, portfolio repository, résumé, GitHub and LinkedIn profiles, and public Plan.
 6. **Write the React explanation:** explain one reusable component and one changing state value using the existing site.
 7. **Plan verification:** a keyboard check, a phone check, and a privacy-data check.
 8. **Plan one measurement:** project-link success rate on a phone, with a pass/fail result for each link.
