@@ -60,8 +60,8 @@ h1 em, .market-copy h2 em { color: var(--orange); font-weight: 400; }
 .hero-art { position: relative; width: min(100%, 430px); aspect-ratio: 1; justify-self: center; }
 .orbit { position: absolute; inset: 11%; border: 1px solid rgba(198,222,210,.4); border-radius: 50%; transform: rotate(-28deg) scaleY(.72); }
 .orbit-two { inset: 17% 5%; border-color: rgba(236,116,72,.7); transform: rotate(34deg) scaleY(.68); }
-.hero .orbit-one { animation: atom-orbit-one 72s linear infinite; }
-.hero .orbit-two { animation: atom-orbit-two 96s linear infinite; }
+.hero .orbit-one { animation: atom-orbit-one 12s linear infinite; }
+.hero .orbit-two { animation: atom-orbit-two 16s linear infinite; }
 .orbit-center { position: absolute; inset: 36%; display: grid; place-items: center; border: 1px solid rgba(245,242,234,.5); border-radius: 50%; background: #29414a; color: var(--yellow); font-size: .7rem; font-weight: 800; letter-spacing: .15em; animation: atom-core-pulse 4s ease-in-out infinite; }
 .orbit-node { position: absolute; padding: .45rem .7rem; border-radius: 99px; background: var(--mint); color: var(--ink-deep); font-size: .68rem; font-weight: 800; }
 .hero .orbit-node { animation: atom-node-drift 5s ease-in-out infinite alternate; }
@@ -88,7 +88,7 @@ h1 em, .market-copy h2 em { color: var(--orange); font-weight: 400; }
     left: auto;
     offset-path: ellipse(35% 22% at 50% 50%);
     offset-rotate: 0deg;
-    animation: atom-node-orbit 24s linear infinite;
+    animation: atom-node-orbit 10s linear infinite;
   }
   .hero .node-team { animation-delay: -6s; }
   .hero .node-product { animation-delay: -12s; }
