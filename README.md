@@ -14,8 +14,10 @@ A source-backed career exploration and portfolio site about Product Management a
 - [AI Solutions Engineer research](research/ai-solutions-engineer.md)
 - [T-shirt brand project case study](research/tshirt-project.md)
 - [Dedicated résumé page](resume.html)
-- [Group project repository](https://github.com/ors2222/archetype_design_persusion)
-- [Completed team repository named in the group README](https://github.com/mnguyenht/Minh_-archetype_design_persusion)
+- [Morrow Beauty Studio group project](https://github.com/cf344/is117-group-business)
+- [Omari's Home Services implementation PR #2](https://github.com/cf344/is117-group-business/pull/2)
+- [Omari's salon research and form review PR #4](https://github.com/cf344/is117-group-business/pull/4)
+- [Omari's individual learning reflection PR #8](https://github.com/cf344/is117-group-business/pull/8)
 - [GitHub profile](https://github.com/ors2222)
 - [LinkedIn profile](https://www.linkedin.com/in/omari-sellers-94310a454/)
 

@@ -9,6 +9,13 @@ Each entry records a change that exists in the repository. Release 1.0 is still 
 - Identified `ors2222/is117-brand-studio` as the learner's T-shirt branding class project and clarified what user stories mean in the project plan.
 - Reviewed the homepage and résumé navigation at keyboard and phone sizes; details are recorded in the public Plan.
 
+## December 3, 2026 — Group project contribution and React reflection
+
+- Verified Omari's Morrow Beauty Studio contributions against merged PR #2 (Home Services implementation), PR #4 (salon research and form review), and PR #8 (individual learning reflection).
+- Updated the group-project story and public project links to point to the correct team repository and individual work evidence.
+- Recorded the learner's React documentary takeaway and explained how reusable role/project cards and a possible portfolio filter relate to the static site without claiming React or filter functionality is implemented.
+- Added a direct public Plan link for the existing project record: `https://ors2222.github.io/research-careers/PROJECT_PLAN.md`.
+
 ## November 5, 2026 — Research base and site foundation (in progress)
 
 - Added the approved project plan and issue map: [commit a844a3b](https://github.com/ors2222/research-careers/commit/a844a3b6b0235399ee52a9d071979ad098f2e826).

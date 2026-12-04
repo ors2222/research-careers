@@ -107,8 +107,8 @@ A **user story** is a short description of what a particular visitor wants to do
 
 1. **As a recruiter**, I want to understand the target role in 30 seconds, so I can decide whether to keep reading.
    **Check:** the homepage names Product Management, the reader goal, and a brief career direction near the top.
-2. **As a recruiter**, I want to understand Omari's contribution to the group project and open its code on a phone, so I can inspect teamwork evidence.
-   **Check:** the planned group-project story names only verified contributions, links the team repository and relevant issue/commit, and opens at a 375-pixel viewport.
+2. **As a recruiter**, I want to understand Omari's contribution to the Morrow Beauty Studio group project and open its code on a phone, so I can inspect teamwork evidence.
+   **Check:** the story says Omari researched competing salon websites and created the Home Services page/content and its styling, with research and QA documentation; it links the merged implementation and review pull requests and opens at a 375-pixel viewport.
 3. **As a recruiter**, I want to understand the T-shirt branding class project's audience research, decision, and current status, so I can distinguish evidence from hypotheses.
    **Check:** the story links the [T-shirt class project](https://github.com/ors2222/is117-brand-studio) and a source artifact, labels unvalidated audience assumptions, and opens at a 375-pixel viewport.
 4. **As a hiring manager**, I want to read the résumé on the portfolio site and verify the GitHub and LinkedIn profiles, so I can find public professional information without opening a separate tab for the résumé.
@@ -118,15 +118,17 @@ A **user story** is a short description of what a particular visitor wants to do
 
 ### Project stories and public links
 
-- **Group project:** [Omari's archetype_design_persusion repository](https://github.com/ors2222/archetype_design_persusion). Its README names [Minh's completed team repository](https://github.com/mnguyenht/Minh_-archetype_design_persusion). Before writing the story, verify Omari's specific contribution from the relevant commit, issue, or pull request; do not imply sole authorship of team work.
+- **Group project:** [Morrow Beauty Studio — IS117 Group Business](https://github.com/cf344/is117-group-business). Omari's merged [Home Services implementation PR #2](https://github.com/cf344/is117-group-business/pull/2) created `services.html`, integrated the section into `index.html`, and updated shared styling plus research, QA, and README documentation. His merged [salon research and form review PR #4](https://github.com/cf344/is117-group-business/pull/4) records competitor research, design rationale, and a peer review linked to issue #3. His [individual learning reflection PR #8](https://github.com/cf344/is117-group-business/pull/8) documents those contributions and learning. Describe this as individual work within a collaborative group project, not sole authorship of the full site.
 - **T-shirt branding class project:** [IS117 Brand Studio project](https://github.com/ors2222/is117-brand-studio), [competitive-landscape research](https://github.com/ors2222/is117-brand-studio/blob/feature/brand-001/docs/research/competitive-landscape-us.md), and [Brand Studio pull request #3](https://github.com/ors2222/is117-brand-studio/pull/3).
 - **Portfolio:** [Research Careers repository](https://github.com/ors2222/research-careers) and [published Career Fieldnotes site](https://ors2222.github.io/research-careers/).
 - **Public profiles and résumé:** [GitHub profile](https://github.com/ors2222), confirmed [LinkedIn profile](https://www.linkedin.com/in/omari-sellers-94310a454/), and [same-site résumé page](resume.html).
 - **Privacy boundary:** keep the full career reflection and personal eligibility details in Canvas; the learner explicitly approved publishing the résumé's contact and education details on the résumé page.
 
-### React component and state plan
+### React documentary connection
 
-After the learner watches the React documentary, the site plan will explain one reusable component and one state example in plain language. A likely component is a project card; it could accept a title, status, summary, evidence links, and a “proposed/completed” label. A likely state example is a filter that changes which portfolio projects are visible. No React implementation is required for this static project; this is a concept explanation tied to the existing site.
+**Learner's takeaway:** “Smaller pieces, clearer flow: When state lives in clear spots and flows predictably, features stay easier to change without breaking unrelated parts.”
+
+**Connection to this site:** the role and project cards are natural component-sized pieces: each can receive its own title, summary, status, and evidence links, then be reused without duplicating page structure. If this static site later becomes interactive, a project filter's selected category would be state owned by the portfolio section; changing it should update only the visible project cards. This is a conceptual application, not a claim that the current HTML/CSS site uses React or has a working project filter.
 
 ### Accessibility, privacy, testing, and measurement
 
@@ -168,7 +170,7 @@ Each actual review should produce 3–5 useful GitHub issues per project. Every 
 
 ### Step-by-step Review 2 process
 
-1. **Watch the React documentary** and take brief, original notes on components and state.
+1. **React documentary — completed:** explain one idea using your site. The learner's recorded takeaway is that small pieces and predictable state flow make features easier to change safely; the role/project cards and a possible portfolio filter are the site examples.
 2. **Write the target-role sentence:** name Product Management, the recruiter/hiring-manager reader, and the evidence goal.
 3. **Compare the layout options** in the public plan and retain the selected postmodern editorial layout, with readable content and accessible, lightweight motion.
 4. **Finalize 3–5 user stories** using the existing plan, with a practical check for each.
