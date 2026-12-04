@@ -5,7 +5,7 @@ Each entry records a change that exists in the repository. Release 1.0 is still 
 ## December 3, 2026 — Review 2 visual direction and résumé page
 
 - Replaced the balanced layout choice with a colorful postmodern editorial direction, keeping clear hierarchy and phone/keyboard access while avoiding a blocking preloader.
-- Added a dedicated same-site résumé page with the content from the published PDF, the confirmed LinkedIn profile, and a download link to the original PDF.
+- Added a dedicated same-site HTML résumé page with the content from the provided résumé and the confirmed LinkedIn profile; the page replaces the public PDF.
 - Identified `ors2222/is117-brand-studio` as the learner's T-shirt branding class project and clarified what user stories mean in the project plan.
 - Reviewed the homepage and résumé navigation at keyboard and phone sizes; details are recorded in the public Plan.
 

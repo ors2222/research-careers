@@ -70,7 +70,7 @@ The learner approved the following decisions for the portfolio implementation:
 - **AI role search:** on December 4, 2026, the learner asked for an employer posting titled AI Solutions Engineer in New York/New Jersey or remote in the U.S.; after the listings reviewed did not yield an exact-title match in those locations, the learner authorized using the Databricks NYC hybrid Associate Forward Deployed Engineer posting as a closely related example. Preserve its actual title and its 2+ years of experience, degree, technical-skill, hybrid, and travel requirements; do not imply the learner currently qualifies.
 - **Visual direction:** a colorful postmodern editorial portfolio that keeps the existing research site's clear hierarchy while adding vivid color, collage-like shapes, expressive type, and lightweight motion. Use HTML/CSS and small progressive enhancements; avoid blocking preloaders and make WebGL optional future work so content remains fast, usable on phones, keyboard-accessible, and comfortable with reduced motion.
 - **LinkedIn:** [Omari Sellers](https://www.linkedin.com/in/omari-sellers-94310a454/) may be linked publicly.
-- **Résumé:** the learner approved publication of [Omari-Sellers-Resume.pdf](assets/Omari-Sellers-Resume.pdf), and requested a same-site HTML résumé page that transcribes its content. Use the confirmed LinkedIn profile [linkedin.com/in/omari-sellers-94310a454](https://www.linkedin.com/in/omari-sellers-94310a454/).
+- **Résumé:** the learner requested a colorful, same-site HTML résumé page using the contents of the provided résumé. The HTML page replaces the public PDF. Use the confirmed LinkedIn profile [linkedin.com/in/omari-sellers-94310a454](https://www.linkedin.com/in/omari-sellers-94310a454/).
 - **React documentary:** the learner will watch it before writing the component/state explanation.
 - **Peer feedback:** no verified feedback from `itssfariha-lab` was found in the repository's issues or pull requests. That collaborator check remains open and must not be treated as received feedback.
 
@@ -112,7 +112,7 @@ A **user story** is a short description of what a particular visitor wants to do
 3. **As a recruiter**, I want to understand the T-shirt branding class project's audience research, decision, and current status, so I can distinguish evidence from hypotheses.
    **Check:** the story links the [T-shirt class project](https://github.com/ors2222/is117-brand-studio) and a source artifact, labels unvalidated audience assumptions, and opens at a 375-pixel viewport.
 4. **As a hiring manager**, I want to read the résumé on the portfolio site and verify the GitHub and LinkedIn profiles, so I can find public professional information without opening a separate tab for the résumé.
-   **Check:** the dedicated résumé page contains the approved résumé content, has a same-site link to the original PDF, and its GitHub and confirmed LinkedIn links resolve; no private reflection or eligibility details appear.
+   **Check:** the dedicated résumé page contains the provided résumé content and its GitHub and confirmed LinkedIn links resolve; no public PDF copy, private reflection, or eligibility details are linked.
 5. **As a classmate or instructor**, I want to open the T-shirt, group, and portfolio repositories and find the public Plan, so I can review project evidence and the testing process.
    **Check:** every repository link is direct and labeled; the Plan contains dated decisions, stories, measures, privacy checks, and peer-feedback status.
 
@@ -121,7 +121,7 @@ A **user story** is a short description of what a particular visitor wants to do
 - **Group project:** [Omari's archetype_design_persusion repository](https://github.com/ors2222/archetype_design_persusion). Its README names [Minh's completed team repository](https://github.com/mnguyenht/Minh_-archetype_design_persusion). Before writing the story, verify Omari's specific contribution from the relevant commit, issue, or pull request; do not imply sole authorship of team work.
 - **T-shirt branding class project:** [IS117 Brand Studio project](https://github.com/ors2222/is117-brand-studio), [competitive-landscape research](https://github.com/ors2222/is117-brand-studio/blob/feature/brand-001/docs/research/competitive-landscape-us.md), and [Brand Studio pull request #3](https://github.com/ors2222/is117-brand-studio/pull/3).
 - **Portfolio:** [Research Careers repository](https://github.com/ors2222/research-careers) and [published Career Fieldnotes site](https://ors2222.github.io/research-careers/).
-- **Public profiles and résumé:** [GitHub profile](https://github.com/ors2222), confirmed [LinkedIn profile](https://www.linkedin.com/in/omari-sellers-94310a454/), [same-site résumé page](resume.html), and [original résumé PDF](assets/Omari-Sellers-Resume.pdf).
+- **Public profiles and résumé:** [GitHub profile](https://github.com/ors2222), confirmed [LinkedIn profile](https://www.linkedin.com/in/omari-sellers-94310a454/), and [same-site résumé page](resume.html).
 - **Privacy boundary:** keep the full career reflection and personal eligibility details in Canvas; the learner explicitly approved publishing the résumé's contact and education details on the résumé page.
 
 ### React component and state plan
@@ -135,7 +135,7 @@ After the learner watches the React documentary, the site plan will explain one 
 - **Privacy check:** do not publish the 250–350-word reflection, work authorization, or private eligibility details. The learner explicitly approved the résumé content, including contact details and expected graduation year, for the public résumé page.
 - **Measure:** project-link success rate. Tool: manual test in a phone-sized browser, with pass/fail notes for every repository and source link.
 
-**Browser check recorded December 3, 2026:** the homepage, résumé, and revisions pages were opened at 320-, 375-, and 768-pixel viewport widths. Each stayed within the viewport with no horizontal overflow; primary navigation links are at least 44 pixels high. On the résumé page, the first keyboard stop is “Skip to content,” followed by the site wordmark; keyboard focus is visible, and the same-site résumé links do not request a new tab. This is a browser viewport check, not a substitute for testing on a physical phone.
+**Browser check recorded December 3, 2026:** the homepage, résumé, and revisions pages were opened at 320-, 375-, and 768-pixel viewport widths. Each stayed within the viewport with no horizontal overflow; primary navigation links are at least 44 pixels high. On the résumé page, the first keyboard stop is “Skip to content,” followed by the site wordmark; keyboard focus is visible, and résumé navigation stays on the site. This is a browser viewport check, not a substitute for testing on a physical phone.
 
 ### AI and peer-review process
 
