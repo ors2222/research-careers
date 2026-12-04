@@ -492,10 +492,11 @@ h1 em, .market-copy h2 em { color: var(--orange); font-weight: 400; }
 .build-content-heading h2 { position: sticky; top: 1rem; font-size: clamp(1.65rem, 8vw, 3.8rem); }
 .build-content-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .8rem; }
 .build-note { padding: 1.1rem; border: 1px solid var(--line); background: var(--paper-light); }
-.build-note:last-child { grid-column: 1 / -1; }
+.build-note:nth-child(3), .build-note:last-child { grid-column: 1 / -1; }
 .build-note h3, .build-peer-script h3 { margin-bottom: .55rem; font-family: var(--display); font-size: clamp(1.05rem, 5vw, 1.3rem); font-weight: 500; }
 .build-note { min-width: 0; }
 .build-note p { margin-bottom: .55rem; color: var(--ink-soft); font-size: .75rem; }
+.build-note li { margin: .35rem 0; color: var(--ink-soft); font-size: .75rem; }
 .build-note a, .build-choice-links a { color: var(--orange-dark); font-weight: 800; }
 .build-note pre { max-width: 100%; padding: .85rem; overflow-x: auto; color: var(--paper-light); background: var(--ink-deep); font-size: .7rem; }
 .build-privacy-note { grid-column: 2; margin: -1rem 0 0; padding: .8rem 1rem; border-left: 4px solid var(--orange); background: #fff0dc; color: var(--ink-soft); font-size: .75rem; }
@@ -542,6 +543,6 @@ h1 em, .market-copy h2 em { color: var(--orange); font-weight: 400; }
   .build-layout-card { min-height: 0; }
   .build-layout-card p { min-height: 0; }
   .build-content { padding: 3rem 1.2rem; }
-  .build-note:last-child { grid-column: 1; }
+  .build-note:nth-child(3), .build-note:last-child { grid-column: 1; }
   .build-choice { padding: 3rem 1.2rem; }
 }
