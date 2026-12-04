@@ -1,7 +1,7 @@
 # AI Solutions Engineer research
 
 **Direction:** exploratory interest in AI Solutions Engineering as a customer-facing technical path alongside Product Management.
-**Research checked:** December 4, 2026.
+**Research checked:** December 3, 2026.
 **Purpose:** compare an official, regionally aligned employer posting with the learner's interests while distinguishing the actual posted job title from the broader career direction.
 
 ## Role card: Databricks — Associate Forward Deployed Engineer (FDE)
@@ -9,7 +9,7 @@
 - **Employer:** Databricks.
 - **Job title:** Associate Forward Deployed Engineer (FDE). This is an adjacent AI/data solutions engineering role, not a posting titled “AI Solutions Engineer.”
 - **Direct source:** [Databricks Careers posting](https://www.databricks.com/company/careers/professional-services-operations/associate-forward-deployed-engineer-8907988002?gh_jid=8907988002).
-- **Date checked:** December 4, 2026.
+- **Date checked:** December 3, 2026.
 - **Role level:** Associate; the posting describes it as early-career but requires prior experience.
 - **Location/work arrangement:** NYC is a U.S. hub city; hybrid office attendance is expected, with up to 20% travel to customer sites.
 - **Availability:** The listing was present on Databricks Careers and accessible when checked. Recheck the employer page before relying on availability.

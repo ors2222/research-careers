@@ -2,7 +2,7 @@
 
 **Project:** a public, student-owned website about Product Management, AI Solutions Engineering, and the portfolio evidence that could support these exploratory paths.
 **Primary direction:** Product Manager (exploratory).  
-**Research checked:** December 4, 2026, unless a source capture says otherwise.
+**Research checked:** December 3, 2026, unless a source capture says otherwise.
 
 ## Purpose
 
@@ -26,7 +26,7 @@ The T-shirt brand project is a case study and learning artifact. It is a separat
 | [#1](https://github.com/ors2222/research-careers/issues/1) | Product Manager research | Google Product Manager I, Ads posting with New York option; responsibilities, qualifications, learner-relevant portfolio evidence; careful BLS context | Dated source notes and linked role card |
 | [#2](https://github.com/ors2222/research-careers/issues/2) | AI Solutions Engineering research | Databricks Associate Forward Deployed Engineer posting; NYC hub, hybrid expectation, Data & AI responsibilities, requirements, and honest role-fit caveats | Dated notes, primary-source link, actual title distinguished from career direction |
 | [#3](https://github.com/ors2222/research-careers/issues/3) | T-shirt case study | Connect the existing brand site and competitor report to portfolio skills without redoing that project | Source-linked case study with assumptions and unverified items labeled |
-| [#4](https://github.com/ors2222/research-careers/issues/4) | Website | Responsive, accessible static site with career motivation, role research, labor context, portfolio path, and sources | Published page, keyboard/mobile checks, source links |
+| [#4](https://github.com/ors2222/research-careers/issues/4) | Website | Responsive, accessible multi-page site with career motivation, role research, labor context, contribution evidence, and a React project-path filter | Published pages, keyboard/mobile checks, source links, and filter results |
 | [#5](https://github.com/ors2222/research-careers/issues/5) | Plan and revisions | Put this Markdown plan and a maintained change log in the website navigation | Navigation entry and dated revision records |
 | [#6](https://github.com/ors2222/research-careers/issues/6) | Visual concepts | Original diagrams that explain PM work, AI Solutions Engineering (using the adjacent FDE example), and the T-shirt project evidence; every visual labeled as a concept | Accessible captions/alt text and visible concept labels |
 | [#7](https://github.com/ors2222/research-careers/issues/7) | Publish and maintain | GitHub Pages workflow, final checks, and linkable public release | Successful Pages deployment and live URL |
@@ -71,8 +71,8 @@ The learner approved the following decisions for the portfolio implementation:
 - **Visual direction:** a colorful postmodern editorial portfolio that keeps the existing research site's clear hierarchy while adding vivid color, collage-like shapes, expressive type, and lightweight motion. Use HTML/CSS and small progressive enhancements; avoid blocking preloaders and make WebGL optional future work so content remains fast, usable on phones, keyboard-accessible, and comfortable with reduced motion.
 - **LinkedIn:** [Omari Sellers](https://www.linkedin.com/in/omari-sellers-94310a454/) may be linked publicly.
 - **Résumé:** the learner requested a colorful, same-site HTML résumé page using the contents of the provided résumé. The HTML page replaces the public PDF. Use the confirmed LinkedIn profile [linkedin.com/in/omari-sellers-94310a454](https://www.linkedin.com/in/omari-sellers-94310a454/).
-- **React documentary:** the learner will watch it before writing the component/state explanation.
-- **Peer feedback:** no verified feedback from `itssfariha-lab` was found in the repository's issues or pull requests. That collaborator check remains open and must not be treated as received feedback.
+- **React documentary:** the learner's takeaway is recorded below and applied in a focused React filter for the three proposed project directions.
+- **Peer feedback:** six open issues (#8–#13) from `itssfariha-lab` were verified on December 4, 2026. The learner chose Fix for all six. Keep them open until the fixes are published and the reviewer can retry them.
 
 ## Review 2 public plan
 
@@ -96,10 +96,10 @@ The selected postmodern editorial direction supports a hiring-focused first impr
 
 | Tool approach | Strength | Tradeoff |
 | --- | --- | --- |
-| **Semantic HTML and CSS, with small vanilla JavaScript only where useful — selected** | Fast static pages, simple hosting, direct keyboard support, easy to inspect, and enough for bold layouts and lightweight motion | More involved interactive state would need to be written and maintained by hand |
-| React with a WebGL library such as Three.js | Reusable interactive components and room for immersive 3D scenes | Adds dependencies and loading/performance work; keyboard access, reduced motion, and phone support need deliberate alternatives |
+| **Semantic HTML and CSS, with React for the project-path filter — selected** | Keeps the multi-page site and URLs stable while giving the three proposed project directions interactive, reusable filter state | Adds a small dependency/build step; the filter still needs keyboard, mobile, and reduced-motion checks |
+| Rebuild the whole site in React with a WebGL library such as Three.js | Reusable interactive components and room for immersive 3D scenes | Adds broader migration, loading/performance, keyboard-access, reduced-motion, and phone-support work not needed for this filter |
 
-The current site is static, so HTML/CSS is the simplest fit. A 3D/WebGL scene is an optional future experiment, not a required deliverable. A blocking preloader is not selected: the page should show its useful content immediately, with decorative motion treated as enhancement.
+The site remains primarily static HTML/CSS; only the proposed project-path filter uses React state. A 3D/WebGL scene is an optional future experiment, not a required deliverable. A blocking preloader is not selected: the page should show its useful content immediately, with decorative motion treated as enhancement.
 
 ### User stories and verification
 
@@ -128,16 +128,18 @@ A **user story** is a short description of what a particular visitor wants to do
 
 **Learner's takeaway:** “Smaller pieces, clearer flow: When state lives in clear spots and flows predictably, features stay easier to change without breaking unrelated parts.”
 
-**Connection to this site:** the role and project cards are natural component-sized pieces: each can receive its own title, summary, status, and evidence links, then be reused without duplicating page structure. If this static site later becomes interactive, a project filter's selected category would be state owned by the portfolio section; changing it should update only the visible project cards. This is a conceptual application, not a claim that the current HTML/CSS site uses React or has a working project filter.
+**Connection to this site:** the role and project cards are natural component-sized pieces. The proposed project-path section now uses a React component with its selected category stored locally; changing the filter updates only the visible cards and result count. The other pages and sections remain static HTML/CSS.
 
 ### Accessibility, privacy, testing, and measurement
 
 - **Keyboard check:** tab through navigation, section links, résumé contact links, and source links; confirm visible focus and no keyboard trap. The skip link must be first and usable.
-- **Phone check:** inspect the homepage, Plan, and résumé at approximately 375 pixels wide and 768 pixels wide; verify wrapping, tap targets, and horizontal overflow.
+- **Phone check:** inspect the homepage and filter at 320, 375, and 768 pixels wide; verify wrapping, 44-pixel filter controls, and horizontal overflow. Test each category with keyboard and touch.
 - **Privacy check:** do not publish the 250–350-word reflection, work authorization, or private eligibility details. The learner explicitly approved the résumé content, including contact details and expected graduation year, for the public résumé page.
 - **Measure:** project-link success rate. Tool: manual test in a phone-sized browser, with pass/fail notes for every repository and source link.
 
 **Browser check recorded December 3, 2026:** the homepage, résumé, and revisions pages were opened at 320-, 375-, and 768-pixel viewport widths. Each stayed within the viewport with no horizontal overflow; primary navigation links are at least 44 pixels high. On the résumé page, the first keyboard stop is “Skip to content,” followed by the site wordmark; keyboard focus is visible, and résumé navigation stays on the site. This is a browser viewport check, not a substitute for testing on a physical phone.
+
+**React filter check recorded December 4, 2026:** Product, Business, and Technology each show their matching card; All restores all three. Keyboard Enter activates the filters, the result count is announced, and widths of 320, 375, and 768 pixels have no horizontal overflow. Reduced-motion mode disables the card entrance animation. The learner also reported that links and buttons worked during a physical-phone check.
 
 ### AI and peer-review process
 
@@ -147,7 +149,22 @@ AI may organize comparisons and drafts, but the learner will verify role cards a
 
 ### Current status
 
-As of December 3, 2026, no issue, pull request, or documented repository comment from `itssfariha-lab` was found in `ors2222/research-careers`. This means the plan should state that peer feedback is **pending**, not that it was received or declined. No useful issues should be invented.
+As of December 4, 2026, six open issues from `itssfariha-lab` are present in `ors2222/research-careers`. The learner chose to fix all six and requested the following:
+
+- Generate styled HTML research pages from the Markdown notes, retaining the original Markdown as source.
+- Make the Morrow Beauty Studio contributions prominent, accurate, and one click from their merged PR evidence; keep the T-shirt project separate.
+- Add a visible résumé Print / Save as PDF action.
+- Use December 3, 2026 as the actual logged source-check date.
+- Make the T-shirt project link lead to a real interactive demo and provide a separate repository link. The Brand Studio repository currently has no GitHub Pages deployment; PR #3 describes only a local preview. The learner will provide a different live demo URL after finishing the class assignment. Do not deploy the unmerged draft or label the repository itself as a live demo.
+
+The issues remain open until the changes are published and the classmate can retry them.
+
+- [#8](https://github.com/ors2222/research-careers/issues/8) — duplicate `portfolio` IDs can send the Portfolio case link to the proposed paths instead of the T-shirt case study; asks for unique IDs and navigation checks across all three pages. The learner also asked for contributions and evidence to be easier to find.
+- [#9](https://github.com/ors2222/research-careers/issues/9) — research links open raw Markdown; the learner requested readable HTML generated from the existing Markdown source.
+- [#10](https://github.com/ors2222/research-careers/issues/10) — Morrow Beauty Studio contributions and PR evidence are hard to find; the learner asked for clear support links and a separate, usable T-shirt demo and repository link.
+- [#11](https://github.com/ors2222/research-careers/issues/11) — the HTML résumé has print styles but no visible print action; the learner requested a Print / Save as PDF option while keeping the colorful HTML résumé.
+- [#12](https://github.com/ors2222/research-careers/issues/12) — the peer observed December 4 date labels as future-dated on December 3; the learner confirmed the source-check record should show December 3, 2026.
+- [#13](https://github.com/ors2222/research-careers/issues/13) — a detailed recruiter user story for making a specific Morrow Beauty Studio contribution findable, with one-click PR evidence, accurate ownership, keyboard access, and phone checks; the learner agreed to make contributions easier to find and verify. Related to #10.
 
 ### What the peer should review
 
@@ -175,12 +192,12 @@ Each actual review should produce 3–5 useful GitHub issues per project. Every 
 3. **Compare the layout options** in the public plan and retain the selected postmodern editorial layout, with readable content and accessible, lightweight motion.
 4. **Finalize 3–5 user stories** using the existing plan, with a practical check for each.
 5. **Plan project links:** include the T-shirt repository, the verified group repository and contribution links, portfolio repository, résumé, GitHub and LinkedIn profiles, and public Plan.
-6. **React explanation — completed:** document the reusable-card and possible-filter examples above; keep the distinction clear that this static site does not currently use React or implement the filter.
+6. **React explanation — completed:** the project-path cards are reusable React content, and the selected filter is local component state; other pages remain static.
 7. **Plan verification:** a keyboard check, a phone check, and a privacy-data check.
 8. **Plan one measurement:** project-link success rate on a phone, with a pass/fail result for each link.
 9. **Request classmate review** of one story and its test.
-10. **Record real feedback** in GitHub Issues. Do not create issue content on behalf of a classmate who has not reviewed the project.
-11. **Categorize each real issue:** Fix, Investigate, Save for later, or Decline.
+10. **Record real feedback — completed:** six issues (#8–#13) from the classmate are open in the repository.
+11. **Categorize each real issue — completed:** the learner selected Fix for #8–#13.
 12. **Explain the category decision** in the issue or documentation.
 13. **If changing code or content, link the issue number** in the commit or pull request.
 14. **Ask the reviewer to retry** and close the issue only after verified improvement or explain why it is intentionally not changing.

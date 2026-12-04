@@ -25,7 +25,15 @@ The site uses employer career pages for job responsibilities and qualifications.
 
 ## Run locally
 
-Open `index.html` in a browser, or serve this directory with any static file server. There is no build step or third-party dependency.
+Install dependencies and build the static site before serving it:
+
+```sh
+npm ci
+npm run build
+python -m http.server 8000 --directory site
+```
+
+Open `http://localhost:8000`. The build creates `site/`, including styled HTML versions of the Markdown research notes; the `.md` files remain available as source documents. Edit the source files, then rerun the build.
 
 ## Project tracking
 
