@@ -87,8 +87,8 @@ See [revisions.html](revisions.html) for the site-facing revision history and [P
 
 ## December 6, 2026 — T-shirt demo and status clarified
 
-- Added a direct link to the published Brand Studio storefront in both portfolio layouts and the résumé, with the source repository kept as a separate link.
-- Updated the case study and project plan to reflect merged PR #3 and the successful GitHub Pages publish run.
+- Added separate Version A and Version B storefront links in both portfolio layouts and the résumé, with the source repository kept separate.
+- Updated the case study and project plan to reflect initial PR #3, Version B PR #10, and the successful GitHub Pages publish run.
 - Kept the class project labeled in progress because audience and product-fit assumptions remain unvalidated.
 - Preserved peer issue #10's request to keep the T-shirt project separate and label it in progress. Added direct demo and repository links for the current project requirements; the peer's retry of these links is still pending.
 
