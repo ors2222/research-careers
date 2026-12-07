@@ -71,7 +71,7 @@ The learner approved the following decisions for the portfolio implementation:
 - **Visual direction:** a colorful postmodern editorial portfolio that keeps the existing research site's clear hierarchy while adding vivid color, collage-like shapes, expressive type, and lightweight motion. Use HTML/CSS and small progressive enhancements; avoid blocking preloaders and make WebGL optional future work so content remains fast, usable on phones, keyboard-accessible, and comfortable with reduced motion.
 - **LinkedIn:** [Omari Sellers](https://www.linkedin.com/in/omari-sellers-94310a454/) may be linked publicly.
 - **Résumé:** the learner requested a colorful, same-site HTML résumé page using the contents of the provided résumé. The HTML page replaces the public PDF. Use the confirmed LinkedIn profile [linkedin.com/in/omari-sellers-94310a454](https://www.linkedin.com/in/omari-sellers-94310a454/).
-- **React documentary:** the learner's takeaway is recorded below and applied in a focused React filter for the three proposed project directions.
+- **React documentary:** the learner's takeaway is recorded below. The earlier interactive filter for three proposed project directions was removed from the recruiter-facing homepage when that directory was trimmed; do not describe the current site as having that filter.
 - **Peer feedback:** six open issues (#8–#13) from `itssfariha-lab` were verified on December 4, 2026. The learner chose Fix for all six. Keep them open until the fixes are published and the reviewer can retry them.
 
 ## Review 2 public plan
@@ -86,11 +86,11 @@ The learner approved the following decisions for the portfolio implementation:
 
 | Option | Strength | Tradeoff |
 | --- | --- | --- |
-| Editorial fieldnotes | Strong personal voice and a memorable research narrative | Can require more reading before a visitor reaches projects |
-| Project-first portfolio | Leads with visible work and a quick recruiter scan | May make career motivation and research appear secondary |
-| **Postmodern editorial — selected** | Keeps the research site's clear hierarchy but uses vivid color, layered shapes, expressive typography, and lightweight motion to make the portfolio memorable | Requires restrained decoration, reduced-motion support, readable contrast, and a fast path to evidence |
+| Editorial fieldnotes (Build A) | Tells the career story and role-research context in Omari's voice | Long research and concept sections can delay access to project evidence |
+| Project-first portfolio (Build B) | Groups projects, contribution proof, résumé, profiles, and repositories for a fast recruiter scan | Makes career motivation and role research less prominent |
+| **Build A with Build B's evidence organization — selected** | Keeps the career story while moving case studies and professional links near the top | Needs concise sections and direct quick links so recruiters are not asked to read everything |
 
-The selected postmodern editorial direction supports a hiring-focused first impression: the color and graphic energy attract attention, while clear headings and navigation preserve quick access to career direction, projects, and source-backed role evidence. Use a lightweight CSS/HTML hero interaction rather than a blocking preloader; consider WebGL only as a later enhancement if it remains optional, responsive, keyboard-accessible, and performant.
+Omari chose to keep Build A as the main portfolio and adopt Build B's quick-access organization after the peer preferred B. The updated Build A places the T-shirt case study, both live demos, repository, résumé, profiles, and Morrow contribution evidence near the top. It removes proposed project directions and repeated business-interest, BLS, and visual-concept sections from the homepage; fuller source notes remain in the research files. Any motion remains optional, responsive, keyboard-accessible, and reduced-motion aware.
 
 ### Tools considered
 
@@ -112,7 +112,7 @@ A **user story** is a short description of what a particular visitor wants to do
 3. **As a recruiter**, I want to understand the T-shirt branding class project's audience research, decision, and current status, so I can distinguish evidence from hypotheses.
    **Check:** the story provides separate direct links to [Version A](https://ors2222.github.io/is117-brand-studio/), [Version B](https://ors2222.github.io/is117-brand-studio/version-b.html), and [source repository](https://github.com/ors2222/is117-brand-studio), plus the [competitive research report](https://github.com/ors2222/is117-brand-studio/blob/main/docs/research/competitive-landscape-us.md); it labels audience and fit as unvalidated and opens at a 375-pixel viewport.
 4. **As a hiring manager**, I want to read the résumé on the portfolio site and verify the GitHub and LinkedIn profiles, so I can find public professional information without opening a separate tab for the résumé.
-   **Check:** the dedicated résumé page contains the provided résumé content and its GitHub and confirmed LinkedIn links resolve; no public PDF copy, private reflection, or eligibility details are linked.
+   **Check:** the top quick-access panel and dedicated résumé page link the approved résumé and confirmed GitHub/LinkedIn profiles; no private reflection or eligibility details are linked.
 5. **As a classmate or instructor**, I want to open the T-shirt, group, and portfolio repositories and find the public Plan, so I can review project evidence and the testing process.
    **Check:** every repository link is direct and labeled; the Plan contains dated decisions, stories, measures, privacy checks, and peer-feedback status.
 
@@ -128,12 +128,12 @@ A **user story** is a short description of what a particular visitor wants to do
 
 **Learner's takeaway:** “Smaller pieces, clearer flow: When state lives in clear spots and flows predictably, features stay easier to change without breaking unrelated parts.”
 
-**Connection to this site:** the role and project cards are natural component-sized pieces. The proposed project-path section now uses a React component with its selected category stored locally; changing the filter updates only the visible cards and result count. The other pages and sections remain static HTML/CSS.
+**Connection to this site:** the learner's takeaway is that small, understandable pieces make changes easier to review. The current portfolio uses semantic HTML/CSS sections and links; the earlier React filter was removed with the proposed-project directory because it was not needed for the recruiter task. Do not claim the current site demonstrates an active React filter.
 
 ### Accessibility, privacy, testing, and measurement
 
 - **Keyboard check:** tab through navigation, section links, résumé contact links, and source links; confirm visible focus and no keyboard trap. The skip link must be first and usable.
-- **Phone check:** inspect the homepage and filter at 320, 375, and 768 pixels wide; verify wrapping, 44-pixel filter controls, and horizontal overflow. Test each category with keyboard and touch.
+- **Phone check:** after the latest layout change, inspect the quick-access links and case-study cards at 320, 375, and 768 pixels wide; verify wrapping, touch targets, keyboard focus, and no horizontal overflow. Record this check only after it is run.
 - **Privacy check:** do not publish the 250–350-word reflection, work authorization, or private eligibility details. The learner explicitly approved the résumé content, including contact details and expected graduation year, for the public résumé page.
 - **Measure:** project-link success rate. Tool: manual test in a phone-sized browser, with pass/fail notes for every repository and source link.
 
@@ -225,4 +225,4 @@ Both layouts link the T-shirt and Morrow Beauty Studio case studies, résumé dr
 
 The Build page records what the learner decided and reviewed, how AI assisted with layout comparison, HTML/CSS drafting, content organization, and test ideas, plus the repository setup commands. The full career reflection and personal eligibility details remain private to Canvas.
 
-**Peer-test status:** pending. The classmate should try the same findability tasks in both layouts without coaching. Record the date, device, outcomes for each task, dead ends, the classmate's preference/reason, and one suggested improvement on the public Build page. No peer findings are claimed until this test occurs. The current planned choice is Build A because it follows the approved editorial direction and gives career context before the evidence; revisit that choice after the test.
+**Peer-review status:** the classmate left comments on issues [#8–#13](https://github.com/ors2222/research-careers/issues/13). Their review verified source links and Morrow PRs, preferred Build B's grouping, and reported that live portfolio pages and LinkedIn could not be opened; it was not a timed human browser walkthrough. Omari keeps Build A with Build B's organization. The updated homepage and direct article have been published; remaining live link, keyboard, mobile, and same-task retry checks must be recorded in the [Build A/B review](https://ors2222.github.io/research-careers/build.html).
