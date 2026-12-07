@@ -3,7 +3,8 @@
 **Related work:** [IS117 Brand Studio repository](https://github.com/ors2222/is117-brand-studio)  
 **Current implementation record:** [BRAND-001 storefront and research, merged PR #3](https://github.com/ors2222/is117-brand-studio/pull/3)  
 **Live storefront demos:** [Version A](https://ors2222.github.io/is117-brand-studio/) · [Version B](https://ors2222.github.io/is117-brand-studio/version-b.html)  
-**Latest storefront update:** [Version B color stage, merged PR #10](https://github.com/ors2222/is117-brand-studio/pull/10)  
+**Latest published storefront update:** [Version B color stage, merged PR #10](https://github.com/ors2222/is117-brand-studio/pull/10)  
+**Review 4 improvement in progress:** [PR #11](https://github.com/ors2222/is117-brand-studio/pull/11) proposes a non-blocking Version A intro and cart quantity controls in both versions; it is open and not yet published.  
 **Competitive report:** [U.S. White T-Shirt Competitive Landscape](https://github.com/ors2222/is117-brand-studio/blob/main/docs/research/competitive-landscape-us.md)  
 **Competitive research captured:** November 3, 2026.
 
@@ -48,7 +49,7 @@ The classmate's comments on [issues #8–#13](https://github.com/ors2222/researc
 
 Since that source review, I updated the portfolio to say PR #3 is merged and both storefront demos are live. I keep Build A as my main portfolio because it tells my career story, but I am adopting Build B's organization: the refreshed Build A puts the T-shirt case, demos, repository, résumé, profiles, and Morrow contribution evidence near the top and removes proposed project paths and repeated context sections. The [Build A/B record](https://ors2222.github.io/research-careers/build.html) tracks the remaining live checks.
 
-The separate T-shirt shop feedback is on [Brand Studio issue #4](https://github.com/ors2222/is117-brand-studio/issues/4). The classmate prefers Version B for its direct product flow while valuing Version A's stronger brand introduction. They suggested cart quantity controls and making Version A's introduction non-blocking. I am implementing both; the classmate's independent live checkout and same-task retest remain to be recorded before issue #4 is closed.
+The separate T-shirt shop feedback is on [Brand Studio issue #4](https://github.com/ors2222/is117-brand-studio/issues/4). The classmate's repository review prefers Version B for its direct product flow while valuing Version A's stronger brand introduction. They suggested cart quantity controls and making Version A's introduction non-blocking. The owner direction is B's colorful product-first feel with some of A's motion and brand personality. PR #11 proposes the optional intro and quantity controls, but a single published hybrid storefront does not exist yet. Both existing A and B stay live for the uncoached baseline. The same classmate's live checkout and post-change retry remain pending; do not describe the code review as a live usability test.
 
 ## Portfolio Improve: peer feedback and change
 
