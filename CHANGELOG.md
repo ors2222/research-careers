@@ -90,4 +90,4 @@ See [revisions.html](revisions.html) for the site-facing revision history and [P
 - Added a direct link to the published Brand Studio storefront in both portfolio layouts and the résumé, with the source repository kept as a separate link.
 - Updated the case study and project plan to reflect merged PR #3 and the successful GitHub Pages publish run.
 - Kept the class project labeled in progress because audience and product-fit assumptions remain unvalidated.
-- Addressed the live demo and repository request in [peer issue #10](https://github.com/ors2222/research-careers/issues/10); the peer retry is still pending.
+- Preserved peer issue #10's request to keep the T-shirt project separate and label it in progress. Added direct demo and repository links for the current project requirements; the peer's retry of these links is still pending.
