@@ -42,20 +42,17 @@ These observations can prompt product questions: what detail does a shopper need
 | Prototype | PR #3 describes a storefront, style-guide explorations, and an accessible size/demo-bag interaction. | State that both prototypes are live and identify the latest implementation PR. Do not imply that user demand or product fit has been validated. |
 | Testing | The PR description reports automated checks for its own branch. | Attribute reported checks to that PR. A passing check is not evidence of market demand, fit, or customer satisfaction. |
 
+## Portfolio peer feedback and layout decision
+
+The classmate's comments on [issues #8–#13](https://github.com/ors2222/research-careers/issues/13) provide source-based retests of the six earlier review issues. In [issue #13](https://github.com/ors2222/research-careers/issues/13), the peer says both layouts contain the project, contribution, résumé, profile, and repository links, verifies Morrow PRs #2, #4, and #8, and prefers Build B because the evidence is grouped for faster scanning. They also found that Brand Studio PR #3 was merged while the portfolio still called it open and the public demo planned. Their report says the live pages and LinkedIn could not be opened, so this was not a timed live browser walkthrough. They say a few live checks remain.
+
+Since that source review, I updated the portfolio to say PR #3 is merged and both storefront demos are live. I keep Build A as my main portfolio because it tells my career story, but I am adopting Build B's organization: the refreshed Build A puts the T-shirt case, demos, repository, résumé, profiles, and Morrow contribution evidence near the top and removes proposed project paths and repeated context sections. The [Build A/B record](https://ors2222.github.io/research-careers/build.html) tracks the remaining live checks.
+
+The separate T-shirt shop feedback is on [Brand Studio issue #4](https://github.com/ors2222/is117-brand-studio/issues/4). The classmate prefers Version B for its direct product flow while valuing Version A's stronger brand introduction. They suggested cart quantity controls and making Version A's introduction non-blocking. I am implementing both; the classmate's independent live checkout and same-task retest remain to be recorded before issue #4 is closed.
+
 ## Portfolio Improve: peer feedback and change
 
-Peer review in [portfolio issue #10](https://github.com/ors2222/research-careers/issues/10) focused on making my Morrow Beauty Studio contribution easier to identify. The reviewer suggested naming my work, linking the relevant pull requests, and labeling ongoing work; they also asked that the T-shirt project stay separate. A follow-up comment confirmed the merged contribution PRs but said the reviewer could not access the live portfolio then, so that comment is not a completed retry.
-
-I kept the work as separate case studies. [Portfolio PR #15](https://github.com/ors2222/research-careers/pull/15) added direct Version A and Version B storefront links across both portfolio layouts and this case study, and kept the creative-shopper audience clearly labeled as a hypothesis. [Portfolio PR #16](https://github.com/ors2222/research-careers/pull/16) corrected the stale “publish a demo” next step after both demos went live, and labeled the shared Morrow group project in progress while distinguishing my already-merged contributions.
-
-The live [Build A/B comparison and uncoached task script](https://ors2222.github.io/research-careers/build.html) asks a classmate to find both storefronts, the repository, current status, my group contribution evidence, résumé, and profiles in each layout. The retry is still pending; no peer result is claimed. The PRs ask the reviewer to retry and report back in issue #10 before that feedback is closed.
-
-
-A classmate's follow-up, shared in chat on December 7, reports that they reviewed both portfolio layouts, the T-shirt project, my Morrow contributions, and my professional links. They prefer Build B because its organization makes the work easier to scan. They also reported seeing the T-shirt PR described as open, although the current published portfolio now identifies Brand Studio PR #3 as merged; I have asked for a refresh check. The classmate says a few live browser checks remain. Their detailed [portfolio issue #13](https://github.com/ors2222/research-careers/issues/13) comment currently visible on GitHub is dated December 5, so the newer findings still need to be added there.
-
-My decision is to keep Build A as the main portfolio and adopt Build B's quicker evidence organization: bring the T-shirt project, résumé, and profile/code links close to the top, and trim proposed or repeated content that slows recruiter scanning. The Build A/B comparison remains available in the [review record](https://ors2222.github.io/research-careers/build.html).
-
-The separate T-shirt shop review is recorded in [Brand Studio issue #4](https://github.com/ors2222/is117-brand-studio/issues/4). The classmate prefers Version B for its direct shopping path, while appreciating Version A's stronger brand introduction. They suggested cart quantity controls and making Version A's intro non-blocking. I am implementing both; live shop checkout and same-peer retesting remain to be checked before the shop issue can be closed.
+See the [peer feedback and layout decision](#portfolio-peer-feedback-and-layout-decision) above and the live [Build A/B record](https://ors2222.github.io/research-careers/build.html). The classmate's source-based review prefers Build B's organization; I keep Build A and am adding quick access to its main evidence. Live browser checks remain distinct from source-based issue retests.
 
 ## Honest next evidence to gather
 
