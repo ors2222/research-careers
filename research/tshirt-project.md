@@ -42,6 +42,14 @@ These observations can prompt product questions: what detail does a shopper need
 | Prototype | PR #3 describes a storefront, style-guide explorations, and an accessible size/demo-bag interaction. | State that both prototypes are live and identify the latest implementation PR. Do not imply that user demand or product fit has been validated. |
 | Testing | The PR description reports automated checks for its own branch. | Attribute reported checks to that PR. A passing check is not evidence of market demand, fit, or customer satisfaction. |
 
+## Portfolio Improve: peer feedback and change
+
+Peer review in [portfolio issue #10](https://github.com/ors2222/research-careers/issues/10) focused on making my Morrow Beauty Studio contribution easier to identify. The reviewer suggested naming my work, linking the relevant pull requests, and labeling ongoing work; they also asked that the T-shirt project stay separate. A follow-up comment confirmed the merged contribution PRs but said the reviewer could not access the live portfolio then, so that comment is not a completed retry.
+
+I kept the work as separate case studies. [Portfolio PR #15](https://github.com/ors2222/research-careers/pull/15) added direct Version A and Version B storefront links across both portfolio layouts and this case study, and kept the creative-shopper audience clearly labeled as a hypothesis. [Portfolio PR #16](https://github.com/ors2222/research-careers/pull/16) corrected the stale “publish a demo” next step after both demos went live, and labeled the shared Morrow group project in progress while distinguishing my already-merged contributions.
+
+The live [Build A/B comparison and uncoached task script](https://ors2222.github.io/research-careers/build.html) asks a classmate to find both storefronts, the repository, current status, my group contribution evidence, résumé, and profiles in each layout. The retry is still pending; no peer result is claimed. The PRs ask the reviewer to retry and report back in issue #10 before that feedback is closed.
+
 ## Honest next evidence to gather
 
 1. Ask a small number of classmates to complete one simple page-finding task and describe where they hesitate. Record the exact task and observations; do not claim statistical significance.
