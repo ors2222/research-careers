@@ -50,6 +50,13 @@ I kept the work as separate case studies. [Portfolio PR #15](https://github.com/
 
 The live [Build A/B comparison and uncoached task script](https://ors2222.github.io/research-careers/build.html) asks a classmate to find both storefronts, the repository, current status, my group contribution evidence, résumé, and profiles in each layout. The retry is still pending; no peer result is claimed. The PRs ask the reviewer to retry and report back in issue #10 before that feedback is closed.
 
+
+A classmate's follow-up, shared in chat on December 7, reports that they reviewed both portfolio layouts, the T-shirt project, my Morrow contributions, and my professional links. They prefer Build B because its organization makes the work easier to scan. They also reported seeing the T-shirt PR described as open, although the current published portfolio now identifies Brand Studio PR #3 as merged; I have asked for a refresh check. The classmate says a few live browser checks remain. Their detailed [portfolio issue #13](https://github.com/ors2222/research-careers/issues/13) comment currently visible on GitHub is dated December 5, so the newer findings still need to be added there.
+
+My decision is to keep Build A as the main portfolio and adopt Build B's quicker evidence organization: bring the T-shirt project, résumé, and profile/code links close to the top, and trim proposed or repeated content that slows recruiter scanning. The Build A/B comparison remains available in the [review record](https://ors2222.github.io/research-careers/build.html).
+
+The separate T-shirt shop review is recorded in [Brand Studio issue #4](https://github.com/ors2222/is117-brand-studio/issues/4). The classmate prefers Version B for its direct shopping path, while appreciating Version A's stronger brand introduction. They suggested cart quantity controls and making Version A's intro non-blocking. I am implementing both; live shop checkout and same-peer retesting remain to be checked before the shop issue can be closed.
+
 ## Honest next evidence to gather
 
 1. Ask a small number of classmates to complete one simple page-finding task and describe where they hesitate. Record the exact task and observations; do not claim statistical significance.
