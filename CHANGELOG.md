@@ -1,6 +1,6 @@
 # Change log
 
-Each entry records a change that exists in the repository. Release 1.0 is still in progress until the site is published and its live URL is verified.
+Each entry records a change that exists in the repository. Release 1.0 is published; human peer retry remains pending where noted.
 
 ## December 4, 2026 — Review 3 Build A/B
 
@@ -8,7 +8,7 @@ Each entry records a change that exists in the repository. Release 1.0 is still 
 - Linked the live Morrow Beauty Studio website prominently in both layouts, alongside the team repository and individual contribution PRs.
 - Added a direct Build A/B project-record page with setup instructions, a transparent AI-assistance note, and the Canvas privacy boundary.
 - Updated the same uncoached classmate tasks to check the live group site, project repository, individual contribution proof, and T-shirt demo status in both layouts; the human test remains pending.
-- Kept the T-shirt storefront demo labeled as planned/local-only; linked the current repository and open PR rather than implying a public demo exists.
+- Linked the live T-shirt storefront separately from its repository; updated the implementation record to merged PR #3 and kept audience and product-fit assumptions labeled unvalidated.
 
 ## December 4, 2026 — React project-path filter and peer feedback
 
@@ -83,3 +83,11 @@ See [revisions.html](revisions.html) for the site-facing revision history and [P
 - Updated the five user stories and checks to cover both the group project and T-shirt project, résumé, real GitHub and LinkedIn profiles, and the portfolio repository.
 - Added the verified public repository links and a reminder to confirm individual group contributions from issue/commit history before describing them.
 - Added public project/profile links to the homepage and README while keeping the full reflection and personal eligibility details private to Canvas.
+
+
+## December 6, 2026 — T-shirt demo and status clarified
+
+- Added a direct link to the published Brand Studio storefront in both portfolio layouts and the résumé, with the source repository kept as a separate link.
+- Updated the case study and project plan to reflect merged PR #3 and the successful GitHub Pages publish run.
+- Kept the class project labeled in progress because audience and product-fit assumptions remain unvalidated.
+- Addressed the live demo and repository request in [peer issue #10](https://github.com/ors2222/research-careers/issues/10); the peer retry is still pending.
