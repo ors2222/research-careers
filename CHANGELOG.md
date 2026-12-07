@@ -91,3 +91,9 @@ See [revisions.html](revisions.html) for the site-facing revision history and [P
 - Updated the case study and project plan to reflect merged PR #3 and the successful GitHub Pages publish run.
 - Kept the class project labeled in progress because audience and product-fit assumptions remain unvalidated.
 - Preserved peer issue #10's request to keep the T-shirt project separate and label it in progress. Added direct demo and repository links for the current project requirements; the peer's retry of these links is still pending.
+
+
+## December 6, 2026 — Pages deployment recovery
+
+- The portfolio build and Pages artifact upload succeeded after the T-shirt link changes. The first publish attempt stayed queued and timed out; a job-only retry reused prior artifacts and failed with a duplicate artifact name.
+- Triggered a clean publish from the latest source so GitHub Actions creates a fresh Pages artifact. See [the first attempt](https://github.com/ors2222/research-careers/actions/runs/47748242625) and [the retry](https://github.com/ors2222/research-careers/actions/runs/47749085624).
