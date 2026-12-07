@@ -80,6 +80,6 @@ Those figures belong to the BLS occupation **Project Management Specialists**. T
 
 ## Portfolio truth check
 
-The T-shirt brand project can show early product thinking through its competitor report, audience hypotheses, design choices, and storefront prototype. Its related GitHub pull request is still open and unmerged; the report labels customer fit and proposed audience as unvalidated. It does not yet prove customer satisfaction, market demand, or production readiness.
+The initial T-shirt storefront/research implementation, [PR #3](https://github.com/ors2222/is117-brand-studio/pull/3), is merged and published. A separate [Review 4 improvement, PR #11](https://github.com/ors2222/is117-brand-studio/pull/11), remains open and is not yet published; it proposes the optional intro, cart quantity controls, and a hybrid storefront. The classmate's independent live checkout and retry are still pending. The project labels customer fit and the proposed audience as unvalidated; it does not prove customer satisfaction, market demand, or production readiness.
 
 For a strong case study, show the decision trail and test evidence, not only a polished screenshot. See [the T-shirt project case study](tshirt-project.md) and the original [Brand Studio PR #3](https://github.com/ors2222/is117-brand-studio/pull/3).
