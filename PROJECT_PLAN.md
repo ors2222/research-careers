@@ -8,7 +8,7 @@
 
 Connect the learner's interest in understanding user needs, improving product satisfaction, guiding a team, and connecting people across languages and perspectives to real job descriptions and concrete portfolio work.
 
-The T-shirt brand project is a case study and learning artifact. It is a separate project with its own decisions, evidence, open pull request, and limitations. This site must link to it rather than imply that career research validates the shirt concept.
+The T-shirt brand project is a case study and learning artifact. It is separate, with its own decisions, evidence, releases, and limitations. This site links to it rather than implying that career research validates the shirt concept.
 
 ## Product boundaries
 
@@ -110,7 +110,7 @@ A **user story** is a short description of what a particular visitor wants to do
 2. **As a recruiter**, I want to understand Omari's contribution to the Morrow Beauty Studio group project and open its code on a phone, so I can inspect teamwork evidence.
    **Check:** the story says Omari researched competing salon websites and created the Home Services page/content and its styling, with research and QA documentation; it links the merged implementation and review pull requests and opens at a 375-pixel viewport.
 3. **As a recruiter**, I want to understand the T-shirt branding class project's audience research, decision, and current status, so I can distinguish evidence from hypotheses.
-   **Check:** the story provides separate direct links to the [live T-shirt shop](https://ors2222.github.io/is117-brand-studio/) and [source repository](https://github.com/ors2222/is117-brand-studio), plus the [competitive research report](https://github.com/ors2222/is117-brand-studio/blob/main/docs/research/competitive-landscape-us.md); it labels audience and fit as unvalidated and opens at a 375-pixel viewport.
+   **Check:** the story provides separate direct links to [Version A](https://ors2222.github.io/is117-brand-studio/), [Version B](https://ors2222.github.io/is117-brand-studio/version-b.html), and [source repository](https://github.com/ors2222/is117-brand-studio), plus the [competitive research report](https://github.com/ors2222/is117-brand-studio/blob/main/docs/research/competitive-landscape-us.md); it labels audience and fit as unvalidated and opens at a 375-pixel viewport.
 4. **As a hiring manager**, I want to read the résumé on the portfolio site and verify the GitHub and LinkedIn profiles, so I can find public professional information without opening a separate tab for the résumé.
    **Check:** the dedicated résumé page contains the provided résumé content and its GitHub and confirmed LinkedIn links resolve; no public PDF copy, private reflection, or eligibility details are linked.
 5. **As a classmate or instructor**, I want to open the T-shirt, group, and portfolio repositories and find the public Plan, so I can review project evidence and the testing process.
@@ -119,7 +119,7 @@ A **user story** is a short description of what a particular visitor wants to do
 ### Project stories and public links
 
 - **Group project:** [Morrow Beauty Studio — IS117 Group Business](https://github.com/cf344/is117-group-business). Omari's merged [Home Services implementation PR #2](https://github.com/cf344/is117-group-business/pull/2) created `services.html`, integrated the section into `index.html`, and updated shared styling plus research, QA, and README documentation. His merged [salon research and form review PR #4](https://github.com/cf344/is117-group-business/pull/4) records competitor research, design rationale, and a peer review linked to issue #3. His [individual learning reflection PR #8](https://github.com/cf344/is117-group-business/pull/8) documents those contributions and learning. Describe this as individual work within a collaborative group project, not sole authorship of the full site.
-- **T-shirt branding class project:** [live IS117 Brand Studio storefront](https://ors2222.github.io/is117-brand-studio/), [source repository](https://github.com/ors2222/is117-brand-studio), [competitive-landscape research](https://github.com/ors2222/is117-brand-studio/blob/main/docs/research/competitive-landscape-us.md), and [merged Brand Studio pull request #3](https://github.com/ors2222/is117-brand-studio/pull/3). The live prototype is published; audience and product-fit assumptions remain unvalidated.
+- **T-shirt branding class project:** [Version A storefront](https://ors2222.github.io/is117-brand-studio/), [Version B](https://ors2222.github.io/is117-brand-studio/version-b.html), [source repository](https://github.com/ors2222/is117-brand-studio), [competitive-landscape research](https://github.com/ors2222/is117-brand-studio/blob/main/docs/research/competitive-landscape-us.md), and [initial storefront and research PR #3](https://github.com/ors2222/is117-brand-studio/pull/3), [Version B PR #10](https://github.com/ors2222/is117-brand-studio/pull/10). Both versions are published; audience and product-fit assumptions remain unvalidated.
 - **Portfolio:** [Research Careers repository](https://github.com/ors2222/research-careers) and [published Career Fieldnotes site](https://ors2222.github.io/research-careers/).
 - **Public profiles and résumé:** [GitHub profile](https://github.com/ors2222), confirmed [LinkedIn profile](https://www.linkedin.com/in/omari-sellers-94310a454/), and [same-site résumé page](resume.html).
 - **Privacy boundary:** keep the full career reflection and personal eligibility details in Canvas; the learner explicitly approved publishing the résumé's contact and education details on the résumé page.
@@ -155,7 +155,7 @@ As of December 4, 2026, six open issues from `itssfariha-lab` are present in `or
 - Make the Morrow Beauty Studio contributions prominent, accurate, and one click from their merged PR evidence; keep the T-shirt project separate.
 - Add a visible résumé Print / Save as PDF action.
 - Use December 3, 2026 as the actual logged source-check date.
-- Provide separate links to the real interactive T-shirt demo and its repository. The Brand Studio PR #3 merged December 4, and its latest GitHub Pages workflow successfully published the main version on December 6 (Eastern). The project remains in progress while audience and product-fit assumptions await validation.
+- Provide separate links to both real interactive T-shirt versions and their repository. Initial Brand Studio PR #3 merged December 4; Version B PR #10 merged December 6 (Eastern), and the latest GitHub Pages workflow published both versions. The project remains in progress while audience and product-fit assumptions await validation.
 
 The issues remain open until the changes are published and the classmate can retry them.
 
