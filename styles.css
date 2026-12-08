@@ -589,3 +589,19 @@ h1 em, .market-copy h2 em { color: var(--orange); font-weight: 400; }
 @media (max-width: 680px) { .quick-project-groups { grid-template-columns: minmax(0, 1fr); } .portfolio-shortcuts { order: 2; align-self: flex-start; } .portfolio-shortcuts .portfolio-shortcut-panel { left: 0; } }
 
 .portfolio-shortcuts .visually-hidden { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
+
+
+/* Peer review #13: one compact recruiter path, with the three-line menu for everything else. */
+.site-header nav[aria-label="Main navigation"] { gap: .35rem .8rem; }
+.site-header nav[aria-label="Main navigation"] a { white-space: nowrap; }
+.hero-actions, .project-first-actions { gap: .7rem; }
+#quick-access .quick-project-groups { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .75rem; }
+#quick-access .quick-link-group { padding: .7rem .85rem; }
+#quick-access .quick-link-group a { gap: .55rem; padding-block: .55rem; }
+.career-material-links { align-content: center; }
+@media (max-width: 680px) {
+  .site-header { align-items: center; flex-direction: row; gap: .75rem; }
+  .site-header nav[aria-label="Main navigation"] { display: none; }
+  .portfolio-shortcuts { order: 0; align-self: auto; margin-left: auto; }
+  #quick-access .quick-project-groups { grid-template-columns: minmax(0, 1fr); }
+}
