@@ -2,6 +2,13 @@
 
 Each entry records a change that exists in the repository. Release 1.0 is published; human peer retry remains pending where noted.
 
+## December 8, 2026 — Final storefront and completed group project
+
+- Published the Blank Theory final hybrid storefront, with Version A and Version B retained as working alternatives. The hybrid takes B's product-first color direction and keeps a short optional brand introduction. The peer's favorable response to the combined preview is recorded as owner-relayed feedback; a public-route and quantity-control confirmation is still requested.
+- Fixed the review-record formatting that blocked the shop's Pages workflow. Automated checks and deployment passed; the public hybrid route and cart quantity controls were checked.
+- Updated the T-shirt case study and both portfolio layouts with the final storefront, merged PR #11, published status, and still-unvalidated audience/fit assumptions.
+- Marked the Morrow Beauty Studio team project complete and retained direct links to the live site, team repository, and my individual merged contributions. The separate Review 4 peer retry remains tracked in the team issue.
+
 ## December 4, 2026 — Review 3 Build A/B
 
 - Published Build A as the editorial Career Fieldnotes layout and added Build B as a separate project-first layout.
