@@ -83,16 +83,16 @@ for (const filename of [
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="${title} — source-backed research notes from Career Fieldnotes.">
-  <title>${title} | Career Fieldnotes</title>
+  <meta name="description" content="${title} — source-backed research notes from Career Portfolio.">
+  <title>${title} | Career Portfolio</title>
   <link rel="stylesheet" href="../styles.css">
 </head>
 <body class="research-page">
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
-    <a class="wordmark" href="../index.html" aria-label="Career Fieldnotes home">
+    <a class="wordmark" href="../index.html" aria-label="Career Portfolio home">
       <span class="wordmark-mark" aria-hidden="true">CF</span>
-      <span>Career Fieldnotes</span>
+      <span>Career Portfolio</span>
     </a>
     <nav aria-label="Main navigation">
       <a href="../index.html#roles">Role research</a>
@@ -103,7 +103,7 @@ for (const filename of [
   </header>
   <main id="main" class="research-page-main">
     <article class="research-article">
-      <p class="eyebrow">Career Fieldnotes / source-backed research</p>
+      <p class="eyebrow">Career Portfolio / source-backed research</p>
       <div class="research-article-content">
         ${rendered}
       </div>
@@ -114,7 +114,7 @@ for (const filename of [
     </article>
   </main>
   <footer class="site-footer">
-    <a class="wordmark footer-mark" href="../index.html"><span class="wordmark-mark" aria-hidden="true">CF</span><span>Career Fieldnotes</span></a>
+    <a class="wordmark footer-mark" href="../index.html"><span class="wordmark-mark" aria-hidden="true">CF</span><span>Career Portfolio</span></a>
     <p>Source-backed career and project research</p>
     <a href="../revisions.html">Revisions &amp; project plan</a>
   </footer>
@@ -138,15 +138,15 @@ await writeFile(
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Readable, styled project plan for the Research Careers portfolio.">
-  <title>${planTitle} | Career Fieldnotes</title>
+  <title>${planTitle} | Career Portfolio</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body class="research-page plan-page">
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
-    <a class="wordmark" href="index.html" aria-label="Career Fieldnotes home">
+    <a class="wordmark" href="index.html" aria-label="Career Portfolio home">
       <span class="wordmark-mark" aria-hidden="true">CF</span>
-      <span>Career Fieldnotes</span>
+      <span>Career Portfolio</span>
     </a>
     <nav aria-label="Main navigation">
       <a href="index.html#roles">Role research</a>
@@ -157,7 +157,7 @@ await writeFile(
   </header>
   <main id="main" class="research-page-main">
     <article class="research-article plan-article">
-      <p class="eyebrow">Career Fieldnotes / project plan</p>
+      <p class="eyebrow">Career Portfolio / project plan</p>
       <div class="research-article-content">
         ${planHtml}
       </div>
@@ -168,7 +168,7 @@ await writeFile(
     </article>
   </main>
   <footer class="site-footer">
-    <a class="wordmark footer-mark" href="index.html"><span class="wordmark-mark" aria-hidden="true">CF</span><span>Career Fieldnotes</span></a>
+    <a class="wordmark footer-mark" href="index.html"><span class="wordmark-mark" aria-hidden="true">CF</span><span>Career Portfolio</span></a>
     <p>Source-backed career and project plan</p>
     <a href="revisions.html">Revisions &amp; project plan</a>
   </footer>
