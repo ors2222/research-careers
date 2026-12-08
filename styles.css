@@ -546,3 +546,27 @@ h1 em, .market-copy h2 em { color: var(--orange); font-weight: 400; }
   .build-note:nth-child(3), .build-note:last-child { grid-column: 1; }
   .build-choice { padding: 3rem 1.2rem; }
 }
+
+
+/* Review issue #13: make the exploratory target role easy to spot in Build B. */
+.project-first-role {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.35rem 0.55rem;
+  margin: 0.5rem 0 1rem;
+  padding: 0.65rem 0.9rem;
+  background: var(--yellow);
+  color: var(--ink-deep);
+  font-size: 0.9rem;
+  font-weight: 750;
+}
+
+.project-first-role strong {
+  font-size: 1.05rem;
+}
+
+.project-first-role span {
+  font-size: 0.75rem;
+  font-weight: 600;
+}
