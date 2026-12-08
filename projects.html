@@ -5,16 +5,27 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Project-first portfolio for Omari Sellers, with case studies, verified contribution evidence, résumé, and profiles.">
   <meta name="theme-color" content="#fff5e7">
-  <title>Selected projects — Omari Sellers</title>
+  <title>Career Portfolio — Selected projects</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body class="project-first-page">
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
-    <a class="wordmark" href="projects.html" aria-label="Selected projects home">
-      <span class="wordmark-mark" aria-hidden="true">OS</span>
-      <span>Omari Sellers / Selected work</span>
+    <a class="wordmark" href="projects.html" aria-label="Career Portfolio home">
+      <span class="wordmark-mark" aria-hidden="true">CP</span>
+      <span>Career Portfolio</span>
     </a>
+    <details class="portfolio-shortcuts">
+      <summary aria-label="Open quick navigation"><span class="shortcut-icon" aria-hidden="true"><i></i><i></i><i></i></span><span class="visually-hidden">Quick navigation</span></summary>
+      <nav class="portfolio-shortcut-panel" aria-label="Quick recruiter navigation">
+        <a href="#projects">Case studies</a>
+        <a href="#tshirt-project">T-shirt case study, storefronts &amp; code</a>
+        <a href="#group-project">Morrow Beauty Studio live site, contribution &amp; team code</a>
+        <a href="resume.html">Résumé</a>
+        <a href="https://github.com/ors2222">GitHub profile</a>
+        <a href="https://www.linkedin.com/in/omari-sellers-94310a454/">LinkedIn profile</a>
+      </nav>
+    </details>
     <nav aria-label="Main navigation">
       <a aria-current="page" href="#projects">Projects</a>
       <a href="#contributions">My contributions</a>
@@ -35,8 +46,8 @@
         <div class="project-first-actions">
           <a class="button button-dark" href="#projects">Explore the projects <span aria-hidden="true">↓</span></a>
           <a class="button button-light" href="resume.html">Open my résumé <span aria-hidden="true">↗</span></a>
-          <a class="button button-light" href="https://cf344.github.io/is117-group-business/">Open Morrow Beauty Studio <span aria-hidden="true">↗</span></a>
-          <a class="button button-light" href="https://github.com/cf344/is117-group-business">Open the group project repository <span aria-hidden="true">↗</span></a>
+          <a class="button button-light" href="#group-project">Find Morrow Beauty Studio live site and contributions <span aria-hidden="true">↗</span></a>
+          <a class="button button-light" href="#group-project">Find the Morrow Beauty Studio team repository <span aria-hidden="true">↗</span></a>
         </div>
       </div>
       <aside class="project-first-index" aria-label="Portfolio contents">
@@ -121,14 +132,31 @@
         <p>Open the résumé draft, then follow the repository links to inspect code and project history.</p>
         <a class="button button-dark" href="resume.html">Read résumé draft <span aria-hidden="true">↗</span></a>
       </div>
-      <div class="project-first-proof-links">
-        <a href="resume.html"><span>01</span><span><strong>Résumé draft</strong><small>Experience · education · projects · skills</small></span><b aria-hidden="true">↗</b></a>
-        <a href="https://github.com/ors2222"><span>02</span><span><strong>GitHub profile</strong><small>Projects and code</small></span><b aria-hidden="true">↗</b></a>
-        <a href="https://www.linkedin.com/in/omari-sellers-94310a454/"><span>03</span><span><strong>LinkedIn profile</strong><small>Professional profile</small></span><b aria-hidden="true">↗</b></a>
-        <a href="https://github.com/ors2222/is117-brand-studio"><span>04</span><span><strong>T-shirt project code</strong><small>Repository · in progress</small></span><b aria-hidden="true">↗</b></a>
-        <a href="https://github.com/cf344/is117-group-business"><span>05</span><span><strong>Group project code</strong><small>Team repository · contribution PRs above</small></span><b aria-hidden="true">↗</b></a>
-        <a href="https://github.com/ors2222/research-careers"><span>06</span><span><strong>Portfolio source code</strong><small>Build setup and history</small></span><b aria-hidden="true">↗</b></a>
-      </div>
+      <div class="project-first-proof-links quick-project-groups">
+  <section class="quick-link-group" aria-labelledby="quick-b-tshirt">
+    <h3 id="quick-b-tshirt">T-shirt Brand Studio</h3>
+    <a href="research/tshirt-project.html"><span>01</span><span><strong>T-shirt case study</strong><small>Research, decisions, and contribution</small></span><b aria-hidden="true">↗</b></a>
+    <a href="https://ors2222.github.io/is117-brand-studio/final.html"><span>02</span><span><strong>Try the final hybrid storefront</strong><small>Logo-led intro and direct shop access</small></span><b aria-hidden="true">↗</b></a>
+    <a href="https://ors2222.github.io/is117-brand-studio/"><span>03</span><span><strong>Try Version A</strong><small>Expressive Creator direction</small></span><b aria-hidden="true">↗</b></a>
+    <a href="https://ors2222.github.io/is117-brand-studio/version-b.html"><span>04</span><span><strong>Try Version B</strong><small>Product-first direction</small></span><b aria-hidden="true">↗</b></a>
+    <a href="https://github.com/ors2222/is117-brand-studio"><span>05</span><span><strong>T-shirt project repository</strong><small>Code for A, B, and hybrid</small></span><b aria-hidden="true">↗</b></a>
+  </section>
+  <section class="quick-link-group" aria-labelledby="quick-b-morrow">
+    <h3 id="quick-b-morrow">Morrow Beauty Studio · complete team project</h3>
+    <a href="#group-project"><span>06</span><span><strong>Jump to the Morrow project</strong><small>My contribution and evidence</small></span><b aria-hidden="true">↓</b></a>
+    <a href="https://cf344.github.io/is117-group-business/"><span>07</span><span><strong>Live Morrow Beauty Studio website</strong><small>Completed team project</small></span><b aria-hidden="true">↗</b></a>
+    <a href="https://cf344.github.io/is117-group-business/services.html"><span>08</span><span><strong>My Home Services page</strong><small>Individual page contribution</small></span><b aria-hidden="true">↗</b></a>
+    <a href="https://github.com/cf344/is117-group-business"><span>09</span><span><strong>Morrow Beauty Studio team repository</strong><small>Shared project code</small></span><b aria-hidden="true">↗</b></a>
+    <a href="https://github.com/cf344/is117-group-business/pull/2"><span>10</span><span><strong>My Home Services contribution · PR #2</strong><small>Merged implementation evidence</small></span><b aria-hidden="true">↗</b></a>
+  </section>
+  <section class="quick-link-group" aria-labelledby="quick-b-career">
+    <h3 id="quick-b-career">Career materials</h3>
+    <a href="resume.html"><span>11</span><span><strong>Résumé</strong><small>Education, experience, projects, skills</small></span><b aria-hidden="true">↗</b></a>
+    <a href="https://github.com/ors2222"><span>12</span><span><strong>GitHub profile</strong><small>Projects and code</small></span><b aria-hidden="true">↗</b></a>
+    <a href="https://www.linkedin.com/in/omari-sellers-94310a454/"><span>13</span><span><strong>LinkedIn profile</strong><small>Professional profile</small></span><b aria-hidden="true">↗</b></a>
+    <a href="https://github.com/ors2222/research-careers"><span>14</span><span><strong>Portfolio repository</strong><small>Website source code</small></span><b aria-hidden="true">↗</b></a>
+  </section>
+</div>
     </section>
 
     <section class="project-first-next" aria-labelledby="project-first-next-title">
