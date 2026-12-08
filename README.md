@@ -17,6 +17,7 @@ A source-backed career exploration and portfolio site about Product Management a
 - [Product Manager role notes](research/product-manager.md)
 - [AI Solutions Engineer research](research/ai-solutions-engineer.md)
 - [T-shirt brand project case study](research/tshirt-project.md)
+- [Morrow Beauty Studio case study](research/morrow-beauty-studio.md)
 - [Try T-shirt storefront Version A](https://ors2222.github.io/is117-brand-studio/)
 - [Try T-shirt storefront Version B](https://ors2222.github.io/is117-brand-studio/version-b.html)
 - [T-shirt project repository](https://github.com/ors2222/is117-brand-studio)

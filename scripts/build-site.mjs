@@ -67,6 +67,7 @@ for (const filename of [
   "product-manager.md",
   "ai-solutions-engineer.md",
   "tshirt-project.md",
+  "morrow-beauty-studio.md",
 ]) {
   await copyFile(
     join(root, "research", filename),
