@@ -572,13 +572,13 @@ h1 em, .market-copy h2 em { color: var(--orange); font-weight: 400; }
 }
 
 /* Recruiter shortcuts and compact project link groups */
-.portfolio-shortcuts { position: relative; z-index: 20; flex: 0 0 auto; }
+.portfolio-shortcuts { position: fixed; top: .8rem; right: clamp(.75rem, 4vw, 4rem); z-index: 1000; flex: 0 0 auto; }
 .portfolio-shortcuts summary { display: grid; min-width: 44px; min-height: 44px; place-items: center; border: 1px solid var(--ink-deep); background: var(--mint); cursor: pointer; list-style: none; }
 .portfolio-shortcuts summary::-webkit-details-marker { display: none; }
 .shortcut-icon { display: grid; gap: 4px; width: 19px; }
 .shortcut-icon i { display: block; height: 2px; background: var(--ink-deep); }
 .portfolio-shortcuts[open] summary { background: var(--yellow); }
-.site-header .portfolio-shortcut-panel { position: absolute; top: calc(100% + .5rem); left: 0; display: none; width: min(340px, calc(100vw - 2rem)); gap: .25rem; padding: .75rem; border: 1px solid var(--ink-deep); background: var(--paper-light); box-shadow: 8px 8px 0 var(--blue); }
+.site-header .portfolio-shortcut-panel { position: absolute; top: calc(100% + .5rem); right: 0; left: auto; display: none; width: min(340px, calc(100vw - 2rem)); gap: .25rem; padding: .75rem; border: 1px solid var(--ink-deep); background: var(--paper-light); box-shadow: 8px 8px 0 var(--blue); }
 .portfolio-shortcuts[open] .portfolio-shortcut-panel { display: grid; }
 .site-header .portfolio-shortcut-panel a { min-height: 44px; justify-content: flex-start; padding: .6rem .75rem; border-bottom: 1px solid var(--line); color: var(--ink-deep); font-size: .75rem; }
 .portfolio-shortcut-panel a:hover { background: var(--yellow); }
@@ -586,7 +586,7 @@ h1 em, .market-copy h2 em { color: var(--orange); font-weight: 400; }
 .quick-link-group { display: grid; grid-template-columns: minmax(0, 1fr); gap: .1rem; min-width: 0; padding: .75rem 1rem; border: 1px solid rgba(23,25,75,.22); background: rgba(255,255,255,.42); }
 .quick-link-group h3 { margin: .25rem 0 .6rem; color: var(--ink-deep); font-family: var(--display); font-size: 1.05rem; font-weight: 600; }
 .quick-link-group a { border-bottom: 1px solid rgba(23,25,75,.14); }
-@media (max-width: 680px) { .quick-project-groups { grid-template-columns: minmax(0, 1fr); } .portfolio-shortcuts { order: 2; align-self: flex-start; } .portfolio-shortcuts .portfolio-shortcut-panel { left: 0; } }
+@media (max-width: 680px) { .quick-project-groups { grid-template-columns: minmax(0, 1fr); } .portfolio-shortcuts { order: 2; align-self: flex-start; } .portfolio-shortcuts .portfolio-shortcut-panel { right: 0; left: auto; } }
 
 .portfolio-shortcuts .visually-hidden { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
 
@@ -599,6 +599,5 @@ h1 em, .market-copy h2 em { color: var(--orange); font-weight: 400; }
 .career-material-links { align-content: center; }
 @media (max-width: 680px) {
   .site-header { align-items: center; flex-direction: row; gap: .75rem; }
-  .portfolio-shortcuts { order: 0; align-self: auto; margin-left: auto; }
   #quick-access .quick-project-groups { grid-template-columns: minmax(0, 1fr); }
 }
