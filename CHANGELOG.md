@@ -104,3 +104,10 @@ See [revisions.html](revisions.html) for the site-facing revision history and [P
 
 - The portfolio build and Pages artifact upload succeeded after the T-shirt link changes. The first publish attempt stayed queued and timed out; a job-only retry reused prior artifacts and failed with a duplicate artifact name.
 - Triggered a clean publish from the latest source so GitHub Actions creates a fresh Pages artifact. See [the first attempt](https://github.com/ors2222/research-careers/actions/runs/47748242625) and [the retry](https://github.com/ors2222/research-careers/actions/runs/47749085624).
+
+
+## December 8, 2026 — Simplified recruiter navigation after peer review
+
+- A classmate found the target role, résumé, case study, work, and role research, but said the repeated navigation links felt cluttered. Omari agreed with the recommendation to keep the three-line menu and simplify the visible navigation.
+- Removed duplicate text navigation from Build A and Build B headers. The three-line recruiter menu keeps access to role research, case studies, résumé, profiles, repositories, and the project record; direct case-study links remain in the page content.
+- Asked the peer to retry both layouts without coaching and report whether the required career and project evidence is still easy to find.
